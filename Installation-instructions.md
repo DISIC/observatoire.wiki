@@ -21,15 +21,19 @@ TODO:
 ## Wikis (creation)
 
 ### Main wiki
-* Install the XWiki Standard Flavor on the main wiki on first run of the wiki
+* Install the XWiki Standard Flavor on the main wiki on first run of the wiki. Create an administrator account called "Admin" during this installation.
 
 ### Subwikis
 
 Demat wiki:
+
 Create a new subwiki, with the following parameters:
-* 
-* 
-* 
+* Pretty name: TODO:
+* wikiid: wikidemat
+* Flavour: XWiki Standard Subwiki flavour, v 9.11.3
+* Owner: the Admin user created during the creation of the main wiki
+* users: only global users
+* membership: only admin can invite users
 
 ## Wikis (installation of applications)
 
