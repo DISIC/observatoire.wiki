@@ -1,0 +1,52 @@
+The following installation instructions explain how to install the project from the code of this repository.
+This project is built to run on top of XWiki Standard , version 9.11.3 - see http://www.xwiki.org .
+
+# Build
+
+Build the code of this repo using maven (set up as explained in http://dev.xwiki.org/xwiki/bin/view/Community/Building/#HInstallingMaven ), with 
+
+`mvn clean install`
+
+then use the built artefacts to install as described under.
+
+# Installation 
+
+## WAR
+
+XWiki standard war, version 9.11.3, which can be downloaded from here: http://maven.xwiki.org/releases/org/xwiki/platform/xwiki-platform-web/9.11.3/ .
+
+The following additional settings are required by the project:
+TODO:
+
+## Wikis (creation)
+
+### Main wiki
+* Install the XWiki Standard Flavor on the main wiki on first run of the wiki
+
+### Subwikis
+
+Demat wiki:
+Create a new subwiki, with the following parameters:
+* 
+* 
+* 
+
+## Wikis (installation of applications)
+
+### Main wiki
+
+* no action
+
+### Demat wiki
+
+Required extensions (to install in administration with Extension Manager):
+* XWiki Livetable Excel Export Macro, version 1.8.2 (extension id: `org.xwiki.contrib:xwiki-livetable-excel-export-macro`)
+
+Custom code
+* Using Administration->Content->Import, import the artifact xwiki-dinsic-wikidemarches-wikis-wikidemat-<version>.xar
+* Manually remove from the wiki the pages that were deleted from the repo since the last install
+
+
+
+
+
