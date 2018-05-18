@@ -28,12 +28,14 @@ TODO:
 Demat wiki:
 
 Create a new subwiki, with the following parameters:
-* Pretty name: TODO:
+* Pretty name: Wiki Dématérialisation
 * wikiid: wikidemat
-* Flavour: XWiki Standard Subwiki flavour, v 9.11.3
+* description: empty
+* Flavor / template: XWiki Standard Flavor Sub Wiki, v 9.11.3
 * Owner: the Admin user created during the creation of the main wiki
-* users: only global users
-* membership: only admin can invite users
+* User scope: Only global users
+* Membership type: Only an admin can invite users
+* Members: empty
 
 ## Wikis (installation of the project)
 
