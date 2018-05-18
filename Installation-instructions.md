@@ -47,6 +47,11 @@ Required extensions (to install in administration with Extension Manager):
 * XWiki Livetable Excel Export Macro, version 1.8.2 (extension id: `org.xwiki.contrib:xwiki-livetable-excel-export-macro`)
 
 Custom code
+
+First install:
+* Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemat-<version>.xar`
+
+Upgrade from a previous version of this project:
 * Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemat-<version>.xar`
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 
