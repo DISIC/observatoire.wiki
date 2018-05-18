@@ -11,17 +11,17 @@ then use the built artefacts to install as described under.
 
 # Installation 
 
-## WAR
+## WAR setup
 
 XWiki standard war, version 9.11.3, which can be downloaded from here: http://maven.xwiki.org/releases/org/xwiki/platform/xwiki-platform-web/9.11.3/ .
 
 The following additional settings are required by the project:
 TODO:
 
-## Wikis (creation)
+## Wikis (initial creation of wikis)
 
 ### Main wiki
-* Install the XWiki Standard Flavor on the main wiki on first run of the wiki. Create an administrator account called "Admin" during this installation.
+* Install the XWiki Standard Flavor on the main wiki on first launch of the war. Create an administrator account called "Admin" during this installation.
 
 ### Subwikis
 
@@ -35,7 +35,7 @@ Create a new subwiki, with the following parameters:
 * users: only global users
 * membership: only admin can invite users
 
-## Wikis (installation of applications)
+## Wikis (installation of the project)
 
 ### Main wiki
 
