@@ -45,7 +45,7 @@ Create a new subwiki, with the following parameters:
 
 ### Demat wiki
 
-Required extensions (to install in administration with Extension Manager):
+Required extensions (to install from Administration -> Extensions):
 * XWiki Livetable Excel Export Macro, version 1.8.2 (extension id: `org.xwiki.contrib:xwiki-livetable-excel-export-macro`)
 
 Custom code
