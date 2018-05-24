@@ -25,12 +25,24 @@ TODO:
 
 ### Subwikis
 
-Demat wiki:
+#### Demat wiki
 
 Create a new subwiki, with the following parameters:
 * Pretty name: Wiki Dématérialisation
-* wikiid: wikidemat
-* description: empty
+* Wiki id: wikidemat
+* Description: empty
+* Flavor / template: XWiki Standard Flavor Sub Wiki, v 9.11.3
+* Owner: the Admin user created during the creation of the main wiki
+* User scope: Only global users
+* Membership type: Only an admin can invite users
+* Members: empty
+
+### Wikidemarches
+
+Create a new subwiki, with the following parameters:
+* Pretty name: Wiki Démarches
+* Wiki id: wikidemarches
+* Description: empty
 * Flavor / template: XWiki Standard Flavor Sub Wiki, v 9.11.3
 * Owner: the Admin user created during the creation of the main wiki
 * User scope: Only global users
@@ -43,7 +55,7 @@ Create a new subwiki, with the following parameters:
 
 * no action
 
-### Demat wiki
+### Wikidemat wiki
 
 Required extensions (to install from Administration -> Extensions):
 * XWiki Livetable Excel Export Macro, version 1.8.2 (extension id: `org.xwiki.contrib:xwiki-livetable-excel-export-macro`)
@@ -59,7 +71,10 @@ Upgrade from a previous version of this project:
 * Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemat-<version>.xar`
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 
+### Wikidemarches wiki
 
+* Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar`
+* Publish data from wikidemat to wikidemarches: go to wikidemat:Publications.WebHome and run each Publication task
 
 
 
