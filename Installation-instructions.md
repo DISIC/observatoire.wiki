@@ -74,7 +74,23 @@ Upgrade from a previous version of this project:
 ### Wikidemarches wiki
 
 * XWiki Livetable Excel Export Macro, version 1.8.2 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro) - TODO: check need of setup of excel plugin in xwiki.cfg - TODO: check it's ok to let any user download the list of procedures (demarches)
+Custom code
+
+First install:
+* Delete the french translation of the Main.WebHome page, as follows:
+** go to wiki administration
+** enable multilanguage, setup english and french as available languages
+** save
+** go on the main page, in french language, and manually change the url the delete action URL with parameter ?language=fr (/xwiki/bin/delete/Main/WebHome?language=fr)
+** confirm delete, accept to delete pages from default extensions
 * Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar`
+
+Upgrade from a previous version of this project:
+* Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar`
+* Manually remove from the wiki the pages that were deleted from the repo since the last install
+
+One time operation: Initial data publication
+
 * Publish data from wikidemat to wikidemarches: go to wikidemat:Publications.WebHome and run each Publication task
 
 
