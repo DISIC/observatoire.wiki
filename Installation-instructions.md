@@ -73,7 +73,9 @@ Upgrade from a previous version of this project:
 
 ### Wikidemarches wiki
 
-* XWiki Livetable Excel Export Macro, version 1.8.2 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro) - TODO: check need of setup of excel plugin in xwiki.cfg - TODO: check it's ok to let any user download the list of procedures (demarches)
+* XWiki Livetable Excel Export Macro, version 1.8.2 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro) - TODO: check need of setup of excel plugin in xwiki.cfg - TODO: check it's ok to let any user 
+download the list of procedures (demarches)
+
 Custom code
 
 First install:
