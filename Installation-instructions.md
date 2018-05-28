@@ -81,11 +81,11 @@ Custom code
 
 First install:
 * Delete the french translation of the Main.WebHome page, as follows:
-** go to wiki administration
-** enable multilanguage, setup english and french as available languages
-** save
-** go on the main page, in french language, and manually change the url the delete action URL with parameter ?language=fr (/xwiki/bin/delete/Main/WebHome?language=fr)
-** confirm delete, accept to delete pages from default extensions
+  * Go to wiki administration
+  * Enable multilanguage, setup english and french as available languages
+  * Save
+  * Go on the main page, in french language, and manually change the url the delete action URL with parameter ?language=fr (/xwiki/bin/delete/Main/WebHome?language=fr)
+  * Confirm delete, accept to delete pages from default extensions
 * Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar`
 
 Upgrade from a previous version of this project:
