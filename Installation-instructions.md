@@ -62,6 +62,7 @@ Required extensions (to install from Administration -> Extensions):
   * TODO: check need of setup of excel plugin in xwiki.cfg
 * Navigation block macro, version 1.0 (extension id: `ludovic:navigation-block-macro`)
 * UIN Script Service (for creating new identifiers from the Demarches creation form): `org.xwiki.contrib:api-uin-scriptservice` version 1.1
+* Job macro: `org.xwiki.contrib:macro-job` version 1.1.1
 
 Custom code
 
