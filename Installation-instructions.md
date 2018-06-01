@@ -61,7 +61,7 @@ Required extensions (to install from Administration -> Extensions):
 * XWiki Livetable Excel Export Macro, version 1.8.2 (extension id: `org.xwiki.contrib:xwiki-livetable-excel-export-macro`)
   * TODO: check need of setup of excel plugin in xwiki.cfg
 * Navigation block macro, version 1.0 (extension id: `ludovic:navigation-block-macro`)
-* UIN Script Service (for creating new identifiers from the Demarches creation form): org.xwiki.contrib:api-uin-scriptservice
+* UIN Script Service (for creating new identifiers from the Demarches creation form): `org.xwiki.contrib:api-uin-scriptservice` version 1.1
 
 Custom code
 
