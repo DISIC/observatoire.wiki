@@ -88,6 +88,7 @@ First install:
   * Go on the main page, in french language, and manually change the url the delete action URL with parameter ?language=fr (/xwiki/bin/delete/Main/WebHome?language=fr)
   * Confirm delete, accept to delete pages from default extensions
 * Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar`
+* UIN Script Service (for creating new Avis): `org.xwiki.contrib:api-uin-scriptservice` version 1.1
 
 Upgrade from a previous version of this project:
 * Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar`
