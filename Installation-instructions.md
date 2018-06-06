@@ -77,6 +77,8 @@ Upgrade from a previous version of this project:
 
 * XWiki Livetable Excel Export Macro, version 1.8.2 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro) - TODO: check need of setup of excel plugin in xwiki.cfg - TODO: check it's ok to let any user 
 download the list of procedures (demarches)
+* UIN Script Service (for creating new Avis): `org.xwiki.contrib:api-uin-scriptservice` version 1.1
+* Ratings API extension `org.xwiki.platform:xwiki-platform-ratings-api` version 9.11.3
 
 Custom code
 
@@ -88,7 +90,7 @@ First install:
   * Go on the main page, in french language, and manually change the url the delete action URL with parameter ?language=fr (/xwiki/bin/delete/Main/WebHome?language=fr)
   * Confirm delete, accept to delete pages from default extensions
 * Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar`
-* UIN Script Service (for creating new Avis): `org.xwiki.contrib:api-uin-scriptservice` version 1.1
+
 
 Upgrade from a previous version of this project:
 * Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar`
