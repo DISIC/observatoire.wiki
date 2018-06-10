@@ -25,7 +25,12 @@ The following additional settings are required by the project:
   * Build xwiki-platform-legacy/xwiki-platform-legacy-oldcore/
   * You will get xwiki-platform-legacy-oldcore-9.11.3.jar ready to be deployed
 
-TODO:
+Deploy the excel plugin in WEB-INF/lib as follows:
+* download the excel plugin jar from http://maven.xwiki.org/releases/org/xwiki/contrib/xwiki-plugin-excel/1.1/xwiki-plugin-excel-1.1.jar and copy it in WEB-INF/lib
+* download jxl plugin from https://repo1.maven.org/maven2/net/sourceforge/jexcelapi/jxl/2.6.12/jxl-2.6.12.jar and copy it in WEB-INF/lib
+* add ",com.xpn.xwiki.plugin.excel.ExcelPlugin" at the end of the value of xwiki.plugins in xwiki.cfg
+* make sure the server is restarted after this operation
+
 
 ## Wikis (initial creation of wikis)
 
