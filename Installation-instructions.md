@@ -72,8 +72,7 @@ Create a new subwiki, with the following parameters:
 ### Wikidemat wiki
 
 Required extensions (to install from Administration -> Extensions):
-* XWiki Livetable Excel Export Macro, version 1.8.2 (extension id: `org.xwiki.contrib:xwiki-livetable-excel-export-macro`)
-  * TODO: check need of setup of excel plugin in xwiki.cfg
+* XWiki Livetable Excel Export Macro, version 2.0 (extension id: `org.xwiki.contrib:xwiki-livetable-excel-export-macro`)
 * Navigation block macro, version 1.0 (extension id: `ludovic:navigation-block-macro`)
 * UIN Script Service (for creating new identifiers from the Demarches creation form): `org.xwiki.contrib:api-uin-scriptservice` version 1.1
 * Job macro: `org.xwiki.contrib:macro-job` version 1.1.1
@@ -89,10 +88,8 @@ Upgrade from a previous version of this project:
 
 ### Wikidemarches wiki
 
-* XWiki Livetable Excel Export Macro, version 1.8.2 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro) - TODO: check need of setup of excel plugin in xwiki.cfg - TODO: check it's ok to let any user 
-download the list of procedures (demarches)
+* XWiki Livetable Excel Export Macro, version 2.0 (extension id: `org.xwiki.contrib:xwiki-livetable-excel-export-macro`) TODO: check it's ok to let any user download the list of procedures (demarches)
 * UIN Script Service (for creating new Avis): `org.xwiki.contrib:api-uin-scriptservice` version 1.1
-* Ratings API extension `org.xwiki.platform:xwiki-platform-ratings-api` version 9.11.3
 
 Custom code
 
