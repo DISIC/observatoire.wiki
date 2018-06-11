@@ -105,9 +105,10 @@ Upgrade from a previous version of this project:
 * Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar`
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 
-One time operation: Initial data publication
+One time operation: Initial data publication and group creation
 
-* Publish data from wikidemat to wikidemarches: go to wikidemat:Publications.WebHome and run each Publication task
+* Publish data from wikidemat to wikidemarches: go to wikidemat:Administration.WebHome and run each Publication task
+* Create groups associated with Directions: go to wikidemat:Administration.WebHome, hit the link "Création de groupes" and follow the instructions
 
 
 
