@@ -16,20 +16,18 @@ then use the built artefacts to install as described under.
 XWiki standard war, version 9.11.3, which can be downloaded from here: http://maven.xwiki.org/releases/org/xwiki/platform/xwiki-platform-web/9.11.3/ .
 
 The following additional settings are required by the project:
-* Apply patch to fix [XWIKI-15307](https://jira.xwiki.org/browse/XWIKI-15307):
-  * Clone XWiki platform: `git clone git@github.com:xwiki/xwiki-platform.git`
-  * Checkout tag 9.11.3: `git checkout xwiki-platform-9.11.3`
-  * Create a branch: DINSICDEMA-9.11.3
-  * In this branch, cherry-pick the following commit: [6f8defa1fc77933baafa4368d907005a04094194](https://github.com/xwiki/xwiki-platform/commit/6f8defa1fc77933baafa4368d907005a04094194)
-  * Build xwiki-platform-oldcore: `mvn clean install -DskipTests=true`
-  * Build xwiki-platform-legacy/xwiki-platform-legacy-oldcore/
-  * You will get xwiki-platform-legacy-oldcore-9.11.3.jar ready to be deployed
 
-Deploy the excel plugin in WEB-INF/lib as follows:
-* download the excel plugin jar from http://maven.xwiki.org/releases/org/xwiki/contrib/xwiki-plugin-excel/1.1/xwiki-plugin-excel-1.1.jar and copy it in WEB-INF/lib
-* download jxl plugin from https://repo1.maven.org/maven2/net/sourceforge/jexcelapi/jxl/2.6.12/jxl-2.6.12.jar and copy it in WEB-INF/lib
-* add ",com.xpn.xwiki.plugin.excel.ExcelPlugin" at the end of the value of xwiki.plugins in xwiki.cfg
-* make sure the server is restarted after this operation
+* Deploy `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` as follows:
+  * Checkout `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` from the bin folder of the wikidemarches git repository
+  * Copy and paste this jar into the WEB-INF/lib folder of the webapp
+  * Remove `xwiki-platform-legacy-oldcore-9.11.3.jar` from the same folder
+  * Restart the server (once the operation below is done as well)
+
+* Deploy the excel plugin in WEB-INF/lib as follows:
+  * download the excel plugin jar from http://maven.xwiki.org/releases/org/xwiki/contrib/xwiki-plugin-excel/1.1/xwiki-plugin-excel-1.1.jar and copy it in WEB-INF/lib
+  * download jxl plugin from https://repo1.maven.org/maven2/net/sourceforge/jexcelapi/jxl/2.6.12/jxl-2.6.12.jar and copy it in WEB-INF/lib
+  * add ",com.xpn.xwiki.plugin.excel.ExcelPlugin" at the end of the value of xwiki.plugins in xwiki.cfg
+  * make sure the server is restarted after this operation
 
 
 ## Wikis (initial creation of wikis)
