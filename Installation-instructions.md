@@ -108,7 +108,6 @@ Upgrade from a previous version of this project:
 One time operation: Initial data publication and group creation
 
 * Publish data from wikidemat to wikidemarches: go to wikidemat:Administration.WebHome and run each Publication task
-* Create groups associated with Directions: go to wikidemat:Administration.WebHome, hit the link "Création de groupes" and follow the instructions
 
 
 
