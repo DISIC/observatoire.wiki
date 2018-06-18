@@ -21,7 +21,7 @@ The following additional settings are required by the project:
 ** Uncomment xwiki.webapppath=
 ** Uncomment xwiki.defaultweb=Main
 ** Configure xwiki.showviewaction=0
-** Install urlrewrite.xml in WEB-INF
+** Install [urlrewrite.xml](https://github.com/DISIC/wikidemarches/blob/97aaad62de22f826be08e4c3727f9727f57fac6d/web/src/main/webapp/WEB-INF/urlrewrite.xml) in WEB-INF
 
 * Deploy `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` as follows:
   * Checkout `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` from the bin folder of the wikidemarches git repository
