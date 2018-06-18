@@ -17,6 +17,9 @@ XWiki standard war, version 9.11.3, which can be downloaded from here: http://ma
 
 The following additional settings are required by the project:
 
+* Deploy XWiki to the webapps/ROOT instead of webapps/xwiki. 
+** Uncomment xwiki.webapppath=  in xwiki.cfg
+
 * Deploy `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` as follows:
   * Checkout `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` from the bin folder of the wikidemarches git repository
   * Copy and paste this jar into the WEB-INF/lib folder of the webapp
