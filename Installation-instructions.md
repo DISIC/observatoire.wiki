@@ -57,10 +57,7 @@ Create a new subwiki, with the following parameters:
 * User scope: Only global users
 * Membership type: Only an admin can invite users
 * Members: empty
-
-Extensions
-
-* Install the Cookie Disclaimer extension
+* SSL: yes
 
 ### Wikidemarches
 
@@ -73,6 +70,7 @@ Create a new subwiki, with the following parameters:
 * User scope: Only global users
 * Membership type: Only an admin can invite users
 * Members: empty
+* SSL: yes
 
 ## Wikis (installation of the project)
 
@@ -87,6 +85,10 @@ Required extensions (to install from Administration -> Extensions):
 * Navigation block macro, version 1.0 (extension id: `ludovic:navigation-block-macro`)
 * UIN Script Service (for creating new identifiers from the Demarches creation form): `org.xwiki.contrib:api-uin-scriptservice` version 1.1
 * Job macro: `org.xwiki.contrib:macro-job` version 1.1.1
+* Cookie Disclaimer extension
+* MenuMacro extension (don't use a global MenuMacro extension as the global wiki is not necessarily accessible with the same security level)
+
+Deactivate Homepage Tour or it will issue an additional request on the home page.
 
 Custom code
 
