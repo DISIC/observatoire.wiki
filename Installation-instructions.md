@@ -84,7 +84,7 @@ Required extensions (to install from Administration -> Extensions):
 * XWiki Livetable Excel Export Macro, version 2.0 (extension id: `org.xwiki.contrib:xwiki-livetable-excel-export-macro`)
 * Navigation block macro, version 1.0 (extension id: `ludovic:navigation-block-macro`)
 * UIN Script Service (for creating new identifiers from the Demarches creation form): `org.xwiki.contrib:api-uin-scriptservice` version 1.1
-* Job macro: `org.xwiki.contrib:macro-job` version 1.1.1
+* Job macro: `org.xwiki.contrib:macro-job` version `1.1.1`
 * Cookie Disclaimer extension
 * MenuMacro extension (don't use a global MenuMacro extension as the global wiki is not necessarily accessible with the same security level)
 
@@ -102,8 +102,8 @@ Upgrade from a previous version of this project:
 ### Wikidemarches wiki
 
 * XWiki Livetable Excel Export Macro, version 2.0 (extension id: `org.xwiki.contrib:xwiki-livetable-excel-export-macro`) TODO: check it's ok to let any user download the list of procedures (demarches)
-* UIN Script Service (for creating new Avis): `org.xwiki.contrib:api-uin-scriptservice` version 1.1
-* Open Sans font as webjar: Using advanced search, install the following extension `org.webjars.bower:open-sans` version 1.1.0
+* UIN Script Service (for creating new Avis): `org.xwiki.contrib:api-uin-scriptservice` version `1.1`
+* Open Sans font as webjar: Using advanced search, install the following extension `org.webjars.bower:open-sans` version `1.1.0`
 
 Custom code
 
