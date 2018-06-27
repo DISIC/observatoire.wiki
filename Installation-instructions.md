@@ -42,7 +42,6 @@ The following additional settings are required by the project:
 
 ### Main wiki
 * Install the XWiki Standard Flavor on the main wiki on first launch of the war. Create an administrator account called "Admin" during this installation.
-* Install the Piwik extension 2.1 and configure a piwik server
 
 ### Subwikis
 
@@ -76,7 +75,8 @@ Create a new subwiki, with the following parameters:
 
 ### Main wiki
 
-* no action
+First install: 
+* Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-xwiki-<version>.xar`
 
 ### Wikidemat wiki
 
