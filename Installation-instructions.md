@@ -121,9 +121,4 @@ Upgrade from a previous version of this project:
 * Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar`
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 
-One time operation: Initial data publication and group creation
-
-* Publish data from wikidemat to wikidemarches: go to wikidemat:Administration.WebHome and run each Publication task
-
-
-
+Then see the data import instructions.
