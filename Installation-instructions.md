@@ -86,7 +86,7 @@ Required extensions (to install from Administration -> Extensions):
 * UIN Script Service (for creating new identifiers from the Demarches creation form): `org.xwiki.contrib:api-uin-scriptservice` version 1.1
 * Job macro: `org.xwiki.contrib:macro-job` version `1.1.1`
 * Cookie Disclaimer extension
-* MenuMacro extension (don't use a global MenuMacro extension as the global wiki is not necessarily accessible with the same security level)
+* Menu extension (don't use a global MenuMacro extension as the global wiki is not necessarily accessible with the same security level): flaviusolaru:navigation-menu-wiki-macro version 1.2
 
 Deactivate Homepage Tour or it will issue an additional request on the home page.
 
