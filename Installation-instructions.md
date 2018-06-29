@@ -120,5 +120,6 @@ First install:
 Upgrade from a previous version of this project:
 * Using Administration->Content->Import, import the artifact `xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar`
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
+* Check what's the biggest existing ID for Avis pages, and copy/paste that value to the UIN administration page.
 
 Then see the data import instructions.
