@@ -105,6 +105,10 @@ Upgrade from a previous version of this project:
 * XWiki Livetable Excel Export Macro, version 2.0 (extension id: `org.xwiki.contrib:xwiki-livetable-excel-export-macro`) TODO: check it's ok to let any user download the list of procedures (demarches)
 * UIN Script Service (for creating new Avis): `org.xwiki.contrib:api-uin-scriptservice` version `1.1`
 * Open Sans font as webjar: Using advanced search, install the following extension `org.webjars.bower:open-sans` version `1.1.0`
+* Query Generator and Query Macro, version 1.4.1 (extension id: `org.xwiki.contrib:application-querygenerator` )
+** edit rights on page Macros.QueryGenerator and give 'view' right only to Admin group (local admin group)
+* AppWithin Minutes Charts and Data, version 1.2.1 (extension id: `org.xwiki.contrib:appwithinminutes-charts` )
+
 
 Custom code
 
