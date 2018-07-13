@@ -37,6 +37,11 @@ The following additional settings are required by the project:
   * add ",com.xpn.xwiki.plugin.excel.ExcelPlugin" at the end of the value of xwiki.plugins in xwiki.cfg
   * make sure the server is restarted after this operation
 
+* Deploy application publication jar in WEB-INF/lib, as follows:
+  * Deploy the JAR built by the module application-publication/application-publication-api (version 1.0-SNAPSHOT) in WEB-INF/lib
+  * make sure the server is restarted after this operation
+
+
 
 ## Wikis (initial creation of wikis)
 
@@ -87,7 +92,6 @@ Required extensions (to install from Administration -> Extensions):
 * Job macro: `org.xwiki.contrib:macro-job` version `1.1.1`
 * Cookie Disclaimer extension
 * Menu extension (don't use a global MenuMacro extension as the global wiki is not necessarily accessible with the same security level): flaviusolaru:navigation-menu-wiki-macro version 1.2
-* Application "application-publication" version 1.0 (extension id: `org.xwiki.contrib:application-publication`, head 0c59cab9b3160cbe4117e37083942f45df20c4ec: deploy the JAR in WEB-INF/lib and import the XAR
 
 Deactivate Homepage Tour or it will issue an additional request on the home page.
 
