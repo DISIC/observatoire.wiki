@@ -92,6 +92,7 @@ Required extensions (to install from Administration -> Extensions):
 * Job macro: `org.xwiki.contrib:macro-job` version `1.1.1`
 * Cookie Disclaimer extension
 * Menu extension (don't use a global MenuMacro extension as the global wiki is not necessarily accessible with the same security level): flaviusolaru:navigation-menu-wiki-macro version 1.2
+* Menu application: `org.xwiki.platform:xwiki-platform-menu-ui` version `9.11.3`
 
 Deactivate Homepage Tour or it will issue an additional request on the home page.
 
