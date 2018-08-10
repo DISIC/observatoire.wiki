@@ -113,7 +113,7 @@ Upgrade from a previous version of this project:
 * Query Generator and Query Macro, version 1.4.1 (extension id: `org.xwiki.contrib:application-querygenerator` )
   * edit rights on page Macros.QueryGenerator and give 'view' right only to Admin group (local admin group)
 * AppWithin Minutes Charts and Data, version 1.2.1 (extension id: `org.xwiki.contrib:appwithinminutes-charts` )
-
+* GitHub application, version 1.3.2 (extension id: `org.xwiki.contrib:application-github-app`)
 
 Custom code
 
