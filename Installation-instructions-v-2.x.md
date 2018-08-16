@@ -56,3 +56,4 @@ The following additional settings are required by the project:
 * UIN Script Service (for creating new Avis): org.xwiki.contrib:api-uin-scriptservice version 1.1
 * Merge the 2 DemarcheSheets from wikidemat and wikidemarches
 * Remove the Menu Demarches.Code.Menu
+* Remove Demarches.Code.Skin
