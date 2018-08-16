@@ -1,1 +1,12 @@
 These instructions describe how to migrate the data from wikidemarches version 1.x to wikidemarches version 2.0. They are written to be used jointly with installation instructions, that describe how to install the 2.0 version of the project.
+
+Copy the following subtrees (with all their descendant pages) from the wikidemat subwiki to the main wiki:
+* Demarches
+* Ministeres
+* Directions
+* Publics
+* Evenements
+
+Copy the following subtrees (with all their descendant pages) from the wikidemarches subwiki to the main wiki:
+* Avis
+* Demandes
