@@ -1,0 +1,1 @@
+These instructions describe how to migrate the data from wikidemarches version 1.x to wikidemarches version 2.0. They are written to be used jointly with installation instructions, that describe how to install the 2.0 version of the project.
