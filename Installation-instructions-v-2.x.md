@@ -51,3 +51,4 @@ The following additional settings are required by the project:
 * copy wikidemat:Demarches.WebHome (and children) to xwiki:Demarches.WebHome
 * copy wikidemarches:Ministeres,Directions,Publics,Evenements to xwiki
 * merge Demarches.Code.Skin and Demarches.Code.WikiDemarchesSkin
+* XWiki Livetable Excel Export Macro, version 2.0 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro)
