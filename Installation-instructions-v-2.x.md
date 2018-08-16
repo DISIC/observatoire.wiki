@@ -52,6 +52,7 @@ The following additional settings are required by the project:
   * Save
   * Go on the main page, in french language, and manually change the url the delete action URL with parameter ?language=fr (/xwiki/bin/delete/Main/WebHome?language=fr)
   * Confirm delete, accept to delete pages from default extensions
+  * Restore the wiki in French language only
 * Import xwiki-dinsic-wikidemarches-wikis-wikidemarches-1.2-SNAPSHOT.xar
 * Delete Demarches.Code.HomeSheet
 * Copy wikidemat:Demarches.WebHome (and children) to xwiki:Demarches.WebHome
