@@ -50,5 +50,6 @@ The following additional settings are required by the project:
 * switch wiki to English only for Main.WebHome to show up correctly
 * copy wikidemat:Demarches.WebHome (and children) to xwiki:Demarches.WebHome
 * copy wikidemarches:Ministeres,Directions,Publics,Evenements to xwiki
-* merge Demarches.Code.Skin and Demarches.Code.WikiDemarchesSkin
+* merge Demarches.Code.Skin (wikidemat) and Demarches.Code.WikiDemarchesSkin (wikidemarches)
 * XWiki Livetable Excel Export Macro, version 2.0 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro)
+* Merge the 2 DemarcheSheets from wikidemat and wikidemarches
