@@ -57,3 +57,4 @@ The following additional settings are required by the project:
 * Merge the 2 DemarcheSheets from wikidemat and wikidemarches
 * Remove the Menu Demarches.Code.Menu
 * Remove Demarches.Code.Skin
+* Open Sans font as webjar: Using advanced search, install the following extension org.webjars.bower:open-sans version 1.1.0
