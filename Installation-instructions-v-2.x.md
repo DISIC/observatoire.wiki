@@ -1,0 +1,1 @@
+These instructions explain how to install wikidemarches (nosdemarches), versions 2.x.
