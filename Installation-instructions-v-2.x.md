@@ -52,4 +52,5 @@ The following additional settings are required by the project:
 * copy wikidemarches:Ministeres,Directions,Publics,Evenements to xwiki
 * merge Demarches.Code.Skin (wikidemat) and Demarches.Code.WikiDemarchesSkin (wikidemarches)
 * XWiki Livetable Excel Export Macro, version 2.0 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro)
+* UIN Script Service (for creating new Avis): org.xwiki.contrib:api-uin-scriptservice version 1.1
 * Merge the 2 DemarcheSheets from wikidemat and wikidemarches
