@@ -46,11 +46,13 @@ The following additional settings are required by the project:
 
 ### Main wiki
 
-* import de wikidemarches xwiki-dinsic-wikidemarches-wikis-wikidemarches-1.2-SNAPSHOT.xar
-* copy Main.WebHome (imported) into Demarches.Code.HomeSheet and update the Main.WebHome documentSheetBinding
-* copy wikidemat:Demarches.WebHome (and children) to xwiki:Demarches.WebHome
-* copy wikidemarches:Ministeres,Directions,Publics,Evenements to xwiki
-* merge Demarches.Code.Skin (wikidemat) and Demarches.Code.WikiDemarchesSkin (wikidemarches)
+* Import xwiki-dinsic-wikidemarches-wikis-wikidemarches-1.2-SNAPSHOT.xar
+* Create Demarches.Code.HomeSheet as on the devwiki
+* Update Main.WebHome DocumentSheetBinding to point at Demarches.Code.HomeSheet
+* Copy wikidemat:Demarches.WebHome (and children) to xwiki:Demarches.WebHome
+* Copy wikidemarches:Ministeres,Directions,Publics,Evenements to xwiki
+* Merge Demarches.Code.Skin (wikidemat) and Demarches.Code.WikiDemarchesSkin (wikidemarches)
 * XWiki Livetable Excel Export Macro, version 2.0 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro)
 * UIN Script Service (for creating new Avis): org.xwiki.contrib:api-uin-scriptservice version 1.1
 * Merge the 2 DemarcheSheets from wikidemat and wikidemarches
+* Remove the Menu Demarches.Code.Menu
