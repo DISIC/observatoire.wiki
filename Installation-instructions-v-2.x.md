@@ -12,7 +12,9 @@ then use the built artefacts to install as described under.
 
 # Installation 
 
-## If this is the first install of the 2.x version and it is an upgrade of an 1.x version, follow the [Migration instructions 1.x -> 2.0](Migration instructions 1.x -> 2.0) before following the instructions under.
+## Migration from 1.x (if necessary)
+
+If this is the first install of the 2.x version and it is an upgrade of an 1.x version, follow the [Migration instructions 1.x -> 2.0](Migration instructions 1.x -> 2.0) before following the instructions under.
 
 ## WAR setup
 
