@@ -47,7 +47,7 @@ The following additional settings are required by the project:
 ### Main wiki
 
 * import de wikidemarches xwiki-dinsic-wikidemarches-wikis-wikidemarches-1.2-SNAPSHOT.xar
-* switch wiki to English only for Main.WebHome to show up correctly
+* copy Main.WebHome (imported) into Demarches.Code.HomeSheet and update the Main.WebHome documentSheetBinding
 * copy wikidemat:Demarches.WebHome (and children) to xwiki:Demarches.WebHome
 * copy wikidemarches:Ministeres,Directions,Publics,Evenements to xwiki
 * merge Demarches.Code.Skin (wikidemat) and Demarches.Code.WikiDemarchesSkin (wikidemarches)
