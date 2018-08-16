@@ -46,6 +46,12 @@ The following additional settings are required by the project:
 
 ### Main wiki
 
+* Delete the french translation of the Main.WebHome page, as follows: 
+  * Go to wiki administration
+  * Enable multilanguage, setup english and french as available languages
+  * Save
+  * Go on the main page, in french language, and manually change the url the delete action URL with parameter ?language=fr (/xwiki/bin/delete/Main/WebHome?language=fr)
+ * Confirm delete, accept to delete pages from default extensions
 * Import xwiki-dinsic-wikidemarches-wikis-wikidemarches-1.2-SNAPSHOT.xar
 * Create Demarches.Code.HomeSheet as on the devwiki
 * Update Main.WebHome DocumentSheetBinding to point at Demarches.Code.HomeSheet
