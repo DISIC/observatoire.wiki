@@ -56,7 +56,7 @@ The following additional settings are required by the project:
 * Import xwiki-dinsic-wikidemarches-wikis-wikidemarches-1.2-SNAPSHOT.xar
 * Delete Demarches.Code.HomeSheet
 * Copy wikidemat:Demarches.WebHome (and children) to xwiki:Demarches.WebHome
-* Copy wikidemarches:Ministeres,Directions,Publics,Evenements to xwiki
+* Copy wikidemat:Ministeres,Directions,Publics,Evenements to xwiki
 * Import Demarches.Code.* from xwiki-dinsic-wikidemarches-wikis-wikidemarches-1.2-SNAPSHOT.xar (it has been erased by the copy of wikidemat:Demarches.WebHome) without importing the following pages: DemarchesSheet, WikiDemarchesSkin, WikiDemarchesTranslations
 * Merge Demarches.Code.Skin (wikidemat) and Demarches.Code.WikiDemarchesSkin (wikidemarches)
 * XWiki Livetable Excel Export Macro, version 2.0 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro)
