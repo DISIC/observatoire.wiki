@@ -7,6 +7,13 @@ Copy the following subtrees (with all their descendant pages) from the wikidemat
 * Publics
 * Evenements
 
+Remove the following pages:
+* Demarches.Code.DINSICTheme
+* Demarches.Code.HomeSheet
+* Demarches.Code.Menu
+* Demarches.Code.Skin
+
+
 Copy the following subtrees (with all their descendant pages) from the wikidemarches subwiki to the main wiki:
 * Avis
 * Demandes
