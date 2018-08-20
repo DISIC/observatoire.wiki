@@ -65,3 +65,7 @@ The following additional settings are required by the project:
 * Remove the Menu Demarches.Code.Menu
 * Remove Demarches.Code.Skin
 * Open Sans font as webjar: Using advanced search, install the following extension org.webjars.bower:open-sans version 1.1.0
+* remove all Demande.*
+* remove Demarches.0
+* remove Demarches.Code.Translations (all translations moved to Demarches/Code/WikiDemarchesTranslations)
+* remove Demarches.Code.NewDemarcheHandler
