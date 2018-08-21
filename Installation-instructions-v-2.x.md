@@ -56,7 +56,7 @@ If this is the first install of the 2.x version and it is an upgrade of an 1.x v
 
 Custom code:
 
-### First install of a 2.x version:
+### First install
 
 * Delete the french translation of the Main.WebHome page, as follows: 
   * Go to wiki administration
@@ -67,7 +67,7 @@ Custom code:
   * Restore the wiki in French language only
 * Import xwiki-dinsic-wikidemarches-wikis-wikidemarches-2.x-SNAPSHOT.xar
 
-### Upgrade from a previous 2.x version:
+### Upgrade from a previous version
 
 * Using Administration->Content->Import, import the artifact xwiki-dinsic-wikidemarches-wikis-main-upgrade-<version>.xar
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
