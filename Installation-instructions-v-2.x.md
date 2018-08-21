@@ -12,10 +12,6 @@ then use the built artefacts to install as described under.
 
 # Installation 
 
-## Migration from 1.x (if necessary)
-
-If this is the first install of the 2.x version and it is an upgrade of an 1.x version, follow the [Migration instructions 1.x -> 2.0](https://github.com/DISIC/wikidemarches/wiki/Migration-instructions-from-1.x-to-2.0) before following the instructions under.
-
 ## WAR setup
 
 XWiki standard war, version 9.11.3, which can be downloaded from here: http://maven.xwiki.org/releases/org/xwiki/platform/xwiki-platform-web/9.11.3/ .
@@ -46,6 +42,22 @@ The following additional settings are required by the project:
 
 ### Main wiki
 
+#### Migration from 1.x (if necessary)
+
+If this is the first install of the 2.x version and it is an upgrade of an 1.x version, follow the [Migration instructions 1.x -> 2.0](https://github.com/DISIC/wikidemarches/wiki/Migration-instructions-from-1.x-to-2.0) before following the instructions under.
+
+Extensions to be installed:
+
+* XWiki Livetable Excel Export Macro, version 2.0 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro)
+* UIN Script Service (for creating new Avis): org.xwiki.contrib:api-uin-scriptservice version 1.1
+* Open Sans font as webjar: Using advanced search, install the following extension org.webjars.bower:open-sans version 1.1.0
+* Query Generator and Query Macro, version 1.4.1 (extension id: org.xwiki.contrib:application-querygenerator )
+  * edit rights on page Macros.QueryGenerator and give 'view' right only to Admin group (local admin group)
+* AppWithin Minutes Charts and Data, version 1.2.1 (extension id: org.xwiki.contrib:appwithinminutes-charts )
+
+Custom code:
+First install of a 2.x version:
+
 * Delete the french translation of the Main.WebHome page, as follows: 
   * Go to wiki administration
   * Enable multilanguage, setup english and french as available languages
@@ -53,19 +65,10 @@ The following additional settings are required by the project:
   * Go on the main page, in french language, and manually change the url the delete action URL with parameter ?language=fr (/xwiki/bin/delete/Main/WebHome?language=fr)
   * Confirm delete, accept to delete pages from default extensions
   * Restore the wiki in French language only
-* Import xwiki-dinsic-wikidemarches-wikis-wikidemarches-1.2-SNAPSHOT.xar
-* Delete Demarches.Code.HomeSheet
-* Copy wikidemat:Demarches.WebHome (and children) to xwiki:Demarches.WebHome
-* Copy wikidemat:Ministeres,Directions,Publics,Evenements to xwiki
-* Import Demarches.Code.* from xwiki-dinsic-wikidemarches-wikis-wikidemarches-1.2-SNAPSHOT.xar (it has been erased by the copy of wikidemat:Demarches.WebHome) without importing the following pages: DemarchesSheet, WikiDemarchesSkin, WikiDemarchesTranslations
-* Merge Demarches.Code.Skin (wikidemat) and Demarches.Code.WikiDemarchesSkin (wikidemarches)
-* XWiki Livetable Excel Export Macro, version 2.0 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro)
-* UIN Script Service (for creating new Avis): org.xwiki.contrib:api-uin-scriptservice version 1.1
-* Merge the 2 DemarcheSheets from wikidemat and wikidemarches
-* Remove the Menu Demarches.Code.Menu
-* Remove Demarches.Code.Skin
-* Open Sans font as webjar: Using advanced search, install the following extension org.webjars.bower:open-sans version 1.1.0
-* Remove all Demande.*
-* Remove Demarches.0
-* Remove Demarches.Code.Translations (all translations moved to Demarches/Code/WikiDemarchesTranslations)
-* Remove Demarches.Code.NewDemarcheHandler
+* Import xwiki-dinsic-wikidemarches-wikis-wikidemarches-2.x-SNAPSHOT.xar
+
+Upgrade from a previous version of this project:
+
+* Using Administration->Content->Import, import the artifact xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar
+* Manually remove from the wiki the pages that were deleted from the repo since the last install
+* Check what's the biggest existing ID for Avis pages, and copy/paste that value to the UIN administration page.
