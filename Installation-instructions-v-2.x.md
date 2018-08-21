@@ -38,15 +38,14 @@ The following additional settings are required by the project:
   * add ",com.xpn.xwiki.plugin.excel.ExcelPlugin" at the end of the value of xwiki.plugins in xwiki.cfg
   * make sure the server is restarted after this operation
 
-## Wikis
 
-### Main wiki
+## Main wiki
 
-#### Migration from 1.x (if necessary)
+### Migration from 1.x (if necessary)
 
 If this is the first install of the 2.x version and it is an upgrade of an 1.x version, follow the [Migration instructions 1.x -> 2.0](https://github.com/DISIC/wikidemarches/wiki/Migration-instructions-from-1.x-to-2.0) before following the instructions under.
 
-Extensions to be installed:
+### Extensions to be installed:###
 
 * XWiki Livetable Excel Export Macro, version 2.0 (extension id: org.xwiki.contrib:xwiki-livetable-excel-export-macro)
 * UIN Script Service (for creating new Avis): org.xwiki.contrib:api-uin-scriptservice version 1.1
@@ -56,7 +55,8 @@ Extensions to be installed:
 * AppWithin Minutes Charts and Data, version 1.2.1 (extension id: org.xwiki.contrib:appwithinminutes-charts )
 
 Custom code:
-First install of a 2.x version:
+
+###First install of a 2.x version:###
 
 * Delete the french translation of the Main.WebHome page, as follows: 
   * Go to wiki administration
@@ -67,8 +67,8 @@ First install of a 2.x version:
   * Restore the wiki in French language only
 * Import xwiki-dinsic-wikidemarches-wikis-wikidemarches-2.x-SNAPSHOT.xar
 
-Upgrade from a previous version of this project:
+###Upgrade from a previous 2.x version:###
 
-* Using Administration->Content->Import, import the artifact xwiki-dinsic-wikidemarches-wikis-wikidemarches-<version>.xar
+* Using Administration->Content->Import, import the artifact xwiki-dinsic-wikidemarches-wikis-main-upgrade-<version>.xar
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
-* Check what's the biggest existing ID for Avis pages, and copy/paste that value to the UIN administration page.
+* Manually upgrade the non-upgradable pages that were modified since last install
