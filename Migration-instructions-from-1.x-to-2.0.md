@@ -17,7 +17,7 @@ Remove the following pages:
 
 Copy the following subtrees (with all their descendant pages) from the wikidemarches subwiki to the main wiki:
 * Avis
-* Tableau de bord
+* TableauDeBord
 * Main.A propos
 
 For the Demandes subtree:
