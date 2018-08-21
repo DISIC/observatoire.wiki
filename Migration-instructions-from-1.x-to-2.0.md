@@ -12,6 +12,7 @@ Remove the following pages:
 * Demarches.Code.HomeSheet
 * Demarches.Code.Menu
 * Demarches.Code.Skin
+* Demarches.Code.Translations
 
 
 Copy the following subtrees (with all their descendant pages) from the wikidemarches subwiki to the main wiki:
