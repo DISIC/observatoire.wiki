@@ -66,6 +66,7 @@ Custom code:
   * Confirm delete, accept to delete pages from default extensions
   * Restore the wiki in French language only
 * Import xwiki-dinsic-wikidemarches-wikis-wikidemarches-2.x-SNAPSHOT.xar
+* Go to the UIN Script Service administration screen and update the avis and demarche IDs are required, based on the highest existing IDs of avis and demarches
 
 ### Upgrade from a previous version
 
