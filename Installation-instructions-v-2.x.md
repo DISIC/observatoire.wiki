@@ -73,3 +73,9 @@ Custom code:
 * Using Administration->Content->Import, import the artifact xwiki-dinsic-wikidemarches-wikis-main-upgrade-<version>.xar
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 * Manually upgrade the non-upgradable pages that were modified since last install
+
+### Migration from 1.x (if necessary)
+
+If this is the first install of the 2.x version and it is an upgrade of an 1.x version, copy the current UIN and increment values from the wikidemarches and wikidemat subwikis into the main wiki, as follows:
+* wikidemat uin -> copied as named "demarches" uin config
+* wikidemarches uin -> copied as named "avis" uin config
