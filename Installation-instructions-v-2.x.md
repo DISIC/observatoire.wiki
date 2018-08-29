@@ -30,7 +30,11 @@ The following additional settings are required by the project:
   * Checkout `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` from the bin folder of the wikidemarches git repository
   * Copy and paste this jar into the WEB-INF/lib folder of the webapp
   * Remove `xwiki-platform-legacy-oldcore-9.11.3.jar` from the same folder
-  * Restart the server (once the operation below is done as well)
+  * Restart the server (once the operations below are done as well)
+* Deploy `xwiki-platform-search-solr-api-DINSICDEMA9.11.3-45ad9b0e084d555ea5dc1361eb7edb41d61e30d0.jar` as follows:
+  * Checkout the jar from the bin folder of the wikidemarches git repository
+  * Copy and paste this jar into the WEB-INF/lib folder of the webapp
+  * Remove `xwiki-platorm-search-solr-api-9.11.3.jar` from that folder
 
 * Deploy the excel plugin in WEB-INF/lib as follows:
   * download the excel plugin jar from http://maven.xwiki.org/releases/org/xwiki/contrib/xwiki-plugin-excel/1.1/xwiki-plugin-excel-1.1.jar and copy it in WEB-INF/lib
