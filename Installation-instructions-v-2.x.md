@@ -66,7 +66,6 @@ Custom code:
   * Confirm delete, accept to delete pages from default extensions
   * Restore the wiki in French language only
 * Import xwiki-dinsic-wikidemarches-wikis-wikidemarches-2.x-SNAPSHOT.xar
-* Go to the UIN Script Service administration screen and update the avis and demarche IDs are required, based on the highest existing IDs of avis and demarches
 
 ### Upgrade from a previous version
 
@@ -79,3 +78,4 @@ Custom code:
 If this is the first install of the 2.x version and it is an upgrade of an 1.x version, copy the current UIN and increment values from the wikidemarches and wikidemat subwikis into the main wiki, as follows:
 * wikidemat uin -> copied as named "demarches" uin config
 * wikidemarches uin -> copied as named "avis" uin config
+The UIN config is available in a dedicated administration subsection (in section "Other").
