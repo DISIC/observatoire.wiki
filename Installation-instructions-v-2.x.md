@@ -78,4 +78,5 @@ Custom code:
 If this is the first install of the 2.x version and it is an upgrade of an 1.x version, copy the current UIN and increment values from the wikidemarches and wikidemat subwikis into the main wiki, as follows:
 * wikidemat uin -> copied as named "demarches" uin config
 * wikidemarches uin -> copied as named "avis" uin config
+
 The UIN config is available in a dedicated administration subsection (in section "Other").
