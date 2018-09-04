@@ -45,6 +45,8 @@ The following additional settings are required by the project:
 
 ## Main wiki
 
+**Important note about user management : All users created on the main wiki must have explicit view rights given to XWikiAllGroup, so that guest cannot access the profile. A script allowing to automatize this is available in Administration.RestrictUsersRights .**
+
 ### Migration from 1.x (if necessary)
 
 If this is the first install of the 2.x version and it is an upgrade of an 1.x version, follow the [Migration instructions 1.x -> 2.0](https://github.com/DISIC/wikidemarches/wiki/Migration-instructions-from-1.x-to-2.0) before following the instructions under.
@@ -80,8 +82,12 @@ Custom code:
 
 ### Migration from 1.x (if necessary)
 
+#### UIN 
 If this is the first install of the 2.x version and it is an upgrade of an 1.x version, copy the current UIN and increment values from the wikidemarches and wikidemat subwikis into the main wiki, as follows:
 * wikidemat uin -> copied as named "demarches" uin config
 * wikidemarches uin -> copied as named "avis" uin config
 
 The UIN config is available in a dedicated administration subsection (in section "Other").
+
+#### User rigths migration
+* Use the script in Administration.RestrictUsersRights with a date parameter at the beginning of the year (e.g. 2018-01-01 00:00 ) to add rights on all user profiles so that they are not visible to guest.
