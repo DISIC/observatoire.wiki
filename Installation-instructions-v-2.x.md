@@ -18,12 +18,17 @@ XWiki standard war, version 9.11.3, which can be downloaded from here: http://ma
 
 The following additional settings are required by the project:
 
+**For migration from 1.x**:
+* Before configuring the war as described below, modify the wiki aliases as follows (in the configuration of the wikis, accessible from the wikis table):
+** main wiki needs to have the URL of the server as alias
+** wikidemarches and wikidemat subwikis need to have their subwiki name as alias
+
 * Deploy XWiki to the webapps/ROOT instead of webapps/xwiki and modify WEB-INF/xwiki.cfg 
   * Uncomment xwiki.webapppath=
   * Uncomment xwiki.defaultweb=Main
   * Configure xwiki.showviewaction=0
-  * Configure xwiki.usepath=0
-  * Configure xwiki.authentication.cookiedomains=wikidemarches.xwiki.com,jenotemademarche.gouv.fr
+  * xwiki.usepath property needs to stay commented (which means it will get its default value, 1)
+  * xwiki.authentication.cookiedomains property needs to stay commented
   * Install [urlrewrite.xml](https://github.com/DISIC/wikidemarches/blob/master/web/src/main/webapp/WEB-INF/urlrewrite.xml) in WEB-INF
 
 * Deploy `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` as follows:
