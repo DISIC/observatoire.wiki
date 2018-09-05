@@ -45,6 +45,9 @@ The following additional settings are required by the project:
   * add ",com.xpn.xwiki.plugin.excel.ExcelPlugin" at the end of the value of xwiki.plugins in xwiki.cfg
   * make sure the server is restarted after this operation
 
+## Apache configuration
+
+This project runs on a standard Apache configuration, which needs to serve the file from  [robots-public.txt](https://github.com/DISIC/wikidemarches/blob/master/web/robots-public.txt) as robots.txt .
 
 ## Main wiki
 
