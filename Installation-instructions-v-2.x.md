@@ -20,7 +20,7 @@ The following additional settings are required by the project:
 
 * **Only for migration from 1.x** : before configuring the war as described below, modify the wiki aliases on the wiki, as follows (in the configuration of the wikis, accessible from the wikis index):
   * main wiki needs to have the URL of the server as alias (e.g. nosdemarches.gouv.fr or wikidemarches.devxwiki.com)
-  * wikidemarches and wikidemat subwikis need to have their subwiki name as alias
+  * all subwikis (wikidemarches and wikidemat) need to have their subwiki name as alias
 * Deploy XWiki to the webapps/ROOT instead of webapps/xwiki and modify WEB-INF/xwiki.cfg 
   * Uncomment xwiki.webapppath=
   * Uncomment xwiki.defaultweb=Main
