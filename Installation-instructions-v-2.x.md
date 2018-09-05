@@ -18,8 +18,7 @@ XWiki standard war, version 9.11.3, which can be downloaded from here: http://ma
 
 The following additional settings are required by the project:
 
-**For migration from 1.x**:
-* Before configuring the war as described below, modify the wiki aliases as follows (in the configuration of the wikis, accessible from the wikis table):
+* **Only for migration from 1.x** : before configuring the war as described below, modify the wiki aliases as follows (in the configuration of the wikis, accessible from the wikis table):
   * main wiki needs to have the URL of the server as alias
   * wikidemarches and wikidemat subwikis need to have their subwiki name as alias
 
