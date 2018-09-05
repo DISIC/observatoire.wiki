@@ -25,8 +25,8 @@ The following additional settings are required by the project:
   * Uncomment xwiki.webapppath=
   * Uncomment xwiki.defaultweb=Main
   * Configure xwiki.showviewaction=0
-  * xwiki.usepath property needs to stay commented (which means it will get its default value, 1)
-  * xwiki.authentication.cookiedomains property needs to stay commented
+  * xwiki.usepath property needs to be commented out (which means it will get its default value, 1)
+  * xwiki.authentication.cookiedomains property needs to be commented out
   * Install [urlrewrite.xml](https://github.com/DISIC/wikidemarches/blob/master/web/src/main/webapp/WEB-INF/urlrewrite.xml) in WEB-INF
 
 * Deploy `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` as follows:
