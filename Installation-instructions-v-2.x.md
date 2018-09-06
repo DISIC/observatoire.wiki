@@ -105,6 +105,9 @@ The UIN config is available in a dedicated administration subsection (in section
 * Rollback the TableauDeBord.WebHome page to the previous version
 * Rollback the XWiki.XWikiAdminGroup page to its previous version, and add explicit view rights on it to group XWiki.XWikiAllGroup
 
+### Data reindexation
+* It is necessary to launch a reindexing of all the wiki data: head to the administration, select "Reindex", "Main wiki".
+
 ## Apache configuration 
 
 * Reactivate the redirection from "/Main/" to "/".
