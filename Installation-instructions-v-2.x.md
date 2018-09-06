@@ -47,7 +47,8 @@ The following additional settings are required by the project:
 
 ## Apache configuration
 
-This project runs on a standard Apache configuration, which needs to serve the file from  [robots-public.txt](https://github.com/DISIC/wikidemarches/blob/master/web/robots-public.txt) as robots.txt .
+* This project runs on a standard Apache configuration, which needs to serve the file from  [robots-public.txt](https://github.com/DISIC/wikidemarches/blob/master/web/robots-public.txt) as robots.txt .
+* Deactivate the redirection from "/Main/" to "/" before the execution of the steps below (and reactivate it once done, as mentioned below).
 
 ## Main wiki
 
@@ -103,3 +104,7 @@ The UIN config is available in a dedicated administration subsection (in section
 #### Handling non-upgradable pages:
 * Rollback the TableauDeBord.WebHome page to the previous version
 * Rollback the XWiki.XWikiAdminGroup page to its previous version, and add explicit view rights on it to group XWiki.XWikiAllGroup
+
+## Apache configuration 
+
+* Reactivate the redirection from "/Main/" to "/".
