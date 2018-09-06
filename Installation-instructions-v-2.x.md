@@ -77,7 +77,7 @@ Custom code:
   * Enable multilanguage, setup english and french as available languages
   * Save
   * Go on the main page, in french language, and manually change the url the delete action URL with parameter ?language=fr (/xwiki/bin/delete/Main/WebHome?language=fr)
-  * Confirm delete, accept to delete pages from default extensions
+  * Confirm delete, accept to delete pages from the extension "XWiki Platform - Distribution - Flavor - Common" (click "sélectionner tout", there's a bug in the platform)
   * Restore the wiki in French language only
 * Uninstall the following extensions: Help Center Application 1.2, Sandbox application 9.11.3, Help Application 9.11.3
 * Import xwiki-dinsic-wikidemarches-wikis-wikidemarches-2.x-SNAPSHOT.xar
