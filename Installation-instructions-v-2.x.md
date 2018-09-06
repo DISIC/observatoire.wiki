@@ -98,7 +98,7 @@ If this is the first install of the 2.x version and it is an upgrade of an 1.x v
 The UIN config is available in a dedicated administration subsection (in section "Other").
 
 #### User rigths migration
-* Use the script in Administration.RestrictUsersRights with a date parameter at the beginning of the year (e.g. 2018-01-01 00:00 ) to add rights on all user profiles so that they are not visible to guest.
+* Use the script in Administration.RestrictUsersRights with a date parameter at the beginning of the year (e.g. 2018-01-01 00:00 ) to add rights on all user profiles so that they are not visible to guest: add ?fromDate=2018-01-01 00:00 to the page URL.
 
 #### Handling non-upgradable pages:
 * Rollback the TableauDeBord.WebHome page to the previous version
