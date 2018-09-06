@@ -1,6 +1,8 @@
 ## Recherche
 
+### Recherche par mot clé d'événement de vie ou de public
 
+Je soumets à la recherche le mot clé "conflit". Je dois obtenir plus d'une centaine de résultats : sont affichées toutes les démarches associées à l'événement de vie "Je fais face à un litige / à un conflit".
 
 ## Soumission d'avis
 
