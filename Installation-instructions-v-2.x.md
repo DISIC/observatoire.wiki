@@ -66,7 +66,9 @@ If this is the first install of the 2.x version and it is an upgrade of an 1.x v
   * edit rights on page Macros.QueryGenerator and give 'view' right only to Admin group (local admin group)
 * AppWithin Minutes Charts and Data, version 1.2.2 (extension id: `org.xwiki.contrib:appwithinminutes-charts` )
 
-Custom code:
+Custom code: 
+
+**Note that for the migration from 1.x to 2.0, the "First install" instructions need to be applied**.
 
 ### First install
 
@@ -97,3 +99,7 @@ The UIN config is available in a dedicated administration subsection (in section
 
 #### User rigths migration
 * Use the script in Administration.RestrictUsersRights with a date parameter at the beginning of the year (e.g. 2018-01-01 00:00 ) to add rights on all user profiles so that they are not visible to guest.
+
+#### Handling non-upgradable pages:
+* Rollback the TableauDeBord.WebHome page to the previous version
+* Rollback the XWiki.XWikiAdminGroup page to its previous version, and add explicit view rights on it to group XWiki.XWikiAllGroup
