@@ -51,7 +51,7 @@ This project runs on a standard Apache configuration, which needs to serve the f
 
 ## Main wiki
 
-**Important note about user management : All users created on the main wiki must have explicit view rights given to XWikiAllGroup, so that guest cannot access the profile. A script allowing to automatize this is available in Administration.RestrictUsersRights .**
+**Important note about user management : For all users created on the main wiki, only XWikiAllGroup and the user itself must have view access on the user profile page (to prevent guest from viewing). A script to automatize this for already created users is available, starting with version 2.0, in Administration.RestrictUsersRights .**
 
 ### Migration from 1.x (if necessary)
 
