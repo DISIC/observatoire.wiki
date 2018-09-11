@@ -16,9 +16,10 @@ Remove the following pages:
 
 
 Copy the following subtrees (with all their descendant pages) from the wikidemarches subwiki to the main wiki:
-* Avis
 * TableauDeBord
 * Main.A propos
+
+Export the tree "Avis.WebHome" of the wikidemarches wiki by visiting "export/Avis/?pages=Avis%25&history=true", then import the XAR into the main wiki, by selecting the following options: "Replace history of documents with the one from the archive" and "Import as backup package" (to keep the author as defined in the XAR).
 
 For the Demandes subtree:
 * on the homepage of the demandes subtree, export everything to Excel and backup. Don't copy it to the main wiki!
