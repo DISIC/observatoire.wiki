@@ -49,6 +49,19 @@ The following additional settings are required by the project:
 
 * This project runs on a standard Apache configuration, which needs to serve the file from  [robots-public.txt](https://github.com/DISIC/wikidemarches/blob/master/web/robots-public.txt) as robots.txt .
 * Deactivate the redirection from "/Main/" to "/" before the execution of the steps below (and reactivate it once done, as mentioned below).
+* The Apache configuration should pass requests to tomcat for / and should include some specific redirections described below
+
+```
+    RewriteEngine On
+    RewriteCond %{HTTP_HOST} !^nosdemarches.gouv.fr
+    RewriteRule ^/?(.*) https://nosdemarches.gouv.fr/$1 [R,L]
+
+    RewriteRule "/robots.txt$" "/robots-public.txt" [L,PT]
+    RewriteRule "^/$" "/bin/view/Main/" [L,PT]
+    RewriteRule "^/bin/view/Main/$" "/" [L,R]
+    RewriteRule "^/bin/Main/$" "/" [L,R]
+    RewriteRule "^/Main/$" "/" [L,R]
+```
 
 ## Main wiki
 
