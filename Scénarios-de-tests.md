@@ -48,3 +48,12 @@ Une fois identifié, depuis la page d'un avis, je peux éditer cet avis et le r�
 
 Une fois identifié, je peux supprimer une démarche.
 
+## Accès restreint en modification aux données ministères, directions, publics, événements
+
+Une fois identifié, si je ne suis pas administrateur, je ne peux pas modifier les données ministères, directions, publics, événements.
+
+## Tests de navigateurs
+
+- Penser aux tests IE. 
+- Compatibilité navigateurs assurée par la version XWiki utilisée : Chrome: 63/64, Firefox: 57/58, Edge: 16, IE: 11. Il faut s'assurer que les développements spécifiques effectués sur la version de base n'apportent pas d'incompatibilité avec ces version. Chrome, Firefox et Edge ne devraient pas poser de problème, en revanche il est possible que IE en pose.
+
