@@ -1,6 +1,6 @@
 ## Suggestions de recherche
 
-Je saisis un mot clé dans la barre de recherche. J'obtiens une liste de suggestions associées à ce mot clé.
+Je saisis un mot clé dans la barre de recherche. J'obtiens une liste de suggestions associées à ce mot clé. Exemple : "naissance". NB : tant que le mot complet n'est pas saisi, il est normal de n'avoir aucune suggestion.
 
 ## Recherche par mot clé d'événement de vie ou de public
 
@@ -16,7 +16,7 @@ J'effectue une recherche. Je peux cliquer sur "Ajouter une démarche manquante".
 
 ## Téléchargement du tableau des démarches
 
-En cliquant sur le bouton "Tableau de bord" je peux visualiser le tableau des démarches et télécharger celui-ci au format Microsoft Excel.
+En cliquant sur le bouton "Tableau de bord" je peux visualiser le tableau des démarches et télécharger celui-ci au format CSV compatible Microsfoft Excel.
 
 ## Protection de l'accès aux profils utilisateurs
 
@@ -38,7 +38,7 @@ Exemple : sélectionner une démarche présente sur la page d'accueil.
 
 ## Ajout de commentaires
 
-Une fois identifié, je peux ajouter des commentaires à une démarches.
+Une fois identifié, je peux ajouter des commentaires à une démarche.
 
 ## Partage d'une démarche par mail
 
