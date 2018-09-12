@@ -94,7 +94,7 @@ Custom code:
   * Confirm delete, accept to delete pages from the extension "XWiki Platform - Distribution - Flavor - Common" (click "sélectionner tout", there's a bug in the platform)
   * Restore the wiki in French language only
 * Uninstall the following extensions: Help Center Application 1.2, Sandbox application 9.11.3, Help Application 9.11.3
-* Import xwiki-dinsic-wikidemarches-wikis-xwiki-<version>.xar
+* Import xwiki-dinsic-wikidemarches-wikis-main-<version>.xar
 
 ### Upgrade from a previous version
 
