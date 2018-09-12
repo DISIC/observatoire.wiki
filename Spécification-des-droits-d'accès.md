@@ -12,4 +12,4 @@ Les droits d'accès sont spécifiés par l'image suivante :
 * XWikiAllGroup has delete right on Demarches.WebHome and descendants
 * only XWikiAdminGroup has update and delete rights on Demarches.Code and descendants
 * Restriction des droits de modification sur les espaces publics, ministères, directions, événements uniquement aux admins
-* Droit pour les utilisateurs connectés de modifier des avis.
+* Droit pour les utilisateurs connectés de modifier des avis. En revanche seuls les administrateurs peuvent modifier 'Avis.WebHome' ainsi que 'Avis.Code.*' et 'Avis.Admin.*'.
