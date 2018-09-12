@@ -44,7 +44,7 @@ Une fois identifié, je peux ajouter des commentaires à une démarches.
 
 Une fois identifié : depuis la page d'une démarche, je peux partager un lien vers la page de la démarche en cliquant sur le bouton en haut à droite, sous-menu "Partager par mail".
 
-## Réaffectation d'un avis à une autre démarche
+## Édition d'avis
 
 Une fois identifié, depuis la page d'un avis, je peux éditer cet avis et le réaffecter à une autre démarche via un champ de suggestion permettant une recherche parmi les démarches existantes.
 
