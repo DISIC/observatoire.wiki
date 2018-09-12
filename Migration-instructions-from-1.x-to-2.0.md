@@ -6,15 +6,15 @@ Copy the following subtrees (with all their descendant pages) from the wikidemat
 * Publics
 * Evenements
 
-Remove the following pages:
+Export the tree "Demarches.WebHome" of the wikidemat wiki by visiting "export/Demarches/?pages=Demarches%25&history=true", then import the XAR into the main wiki after selecting the following options: "Replace history of documents with the one from the archive" and "Import as backup package" (to keep the author as defined in the XAR).
+
+Remove the following pages from the main wiki:
 * Demarches.Code.DINSICTheme
 * Demarches.Code.HomeSheet
 * Demarches.Code.Menu
 * Demarches.Code.Skin
 * Demarches.Code.Translations
 
-
-Export the tree "Demarches.WebHome" of the wikidemat wiki by visiting "export/Demarches/?pages=Demarches%25&history=true", then import the XAR into the main wiki after selecting the following options: "Replace history of documents with the one from the archive" and "Import as backup package" (to keep the author as defined in the XAR).
 
 Export tree "Avis.WebHome" of the wikidemarches wiki by visiting "export/Avis/?pages=Avis%25&history=true", then import the XAR into the main wiki, after selecting the following options: "Replace history of documents with the one from the archive" and "Import as backup package" (to keep the author as defined in the XAR).
 
