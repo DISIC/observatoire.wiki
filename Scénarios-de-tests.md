@@ -26,6 +26,10 @@ Si je ne suis pas identifié, je ne suis pas autorisé à accéder aux profils d
 
 Une fois identifié, je clique sur le bouton "Démarches" de la page d'accueil. Le tableau des démarches doit être pré-filtré sur les directions auxquelles j'appartiens.
 
+## Masquage des boutons d'actions sur la page de recherche
+
+Les boutons d'actions de la page de recherche ('Main.Search') ne sont affichés qu'aux administrateurs qui sont en plus "utilisateurs avancés".
+
 ## Consultation des avis associés à une démarche
 
 Une fois identifié, je me rends sur la page d'une démarche. Trois onglets sont disponibles : celui de présentation de la démarche, celui de présentation des avis associés à cette démarche, celui de soumission d'un nouvel avis.
