@@ -104,7 +104,7 @@ Custom code:
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 * Manually upgrade the non-upgradable pages that were modified since last install
 ** if TableauDeBord.WebHome is upgraded, re-generate the attached demarches.csv file by exporting in excel, removing the last 2 columns, saving as csv (tab separated, encoding UTF-16) and then resaving with encoding "UTF-16 LE with BOM"
-* **For upgrades to 2.1 version and above**: compute the demarches stats cache by accessing the page Avis.Code.AvisStatsManager and clicking on "Initialiser les statistiques pour toutes les demarches"
+* **For the first upgrade to a version >= 2.1**: compute the demarches stats cache by accessing the page Avis.Code.AvisStatsManager and clicking on "Initialiser les statistiques pour toutes les demarches"
   * in order to follow the logs of this operation, activate "Debug" log level (from Administration -> Jurnalisation) for the class com.xwiki.projects.dinsic.wikidemarches.extensions.avisstats.DefaultAvisStatsManager .
 
 ### Migration from 1.x (if necessary)
