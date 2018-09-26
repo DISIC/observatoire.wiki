@@ -39,6 +39,8 @@ The following additional settings are required by the project:
   * Copy and paste this jar into the WEB-INF/lib folder of the webapp
   * Remove `xwiki-platorm-search-solr-api-9.11.3.jar` from that folder
 
+* Deploy the avis-stats-api-<version>.jar, built or released from module extensions/avis-stats/avis-stats-api in WEB-INF/lib
+
 * Deploy the excel plugin in WEB-INF/lib as follows:
   * download the excel plugin jar from http://maven.xwiki.org/releases/org/xwiki/contrib/xwiki-plugin-excel/1.1/xwiki-plugin-excel-1.1.jar and copy it in WEB-INF/lib
   * download jxl plugin from https://repo1.maven.org/maven2/net/sourceforge/jexcelapi/jxl/2.6.12/jxl-2.6.12.jar and copy it in WEB-INF/lib
@@ -101,6 +103,9 @@ Custom code:
 * Using Administration->Content->Import, import the artifact xwiki-dinsic-wikidemarches-wikis-main-upgrade-<version>.xar
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 * Manually upgrade the non-upgradable pages that were modified since last install
+** if TableauDeBord.WebHome is upgraded, re-generate the attached demarches.csv file by exporting in excel, removing the last 2 columns, saving as csv (tab separated, encoding UTF-16) and then resaving with encoding "UTF-16 LE with BOM"
+* **For upgrades to 2.1 version and above**: compute the demarches stats cache by accessing the page Avis.Code.AvisStatsManager and clicking on "Initialiser les statistiques pour toutes les demarches"
+  * in order to follow the logs of this operation, activate "Debug" log level (from Administration -> Jurnalisation) for the class com.xwiki.projects.dinsic.wikidemarches.extensions.avisstats.DefaultAvisStatsManager .
 
 ### Migration from 1.x (if necessary)
 
