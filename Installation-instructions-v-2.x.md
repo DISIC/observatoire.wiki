@@ -82,6 +82,7 @@ If this is the first install of the 2.x version and it is an upgrade of an 1.x v
   * edit rights on page Macros.QueryGenerator and give 'view' right only to Admin group (local admin group)
 * AppWithin Minutes Charts and Data, version 1.2.2 (extension id: `org.xwiki.contrib:appwithinminutes-charts` )
 * BatchImport version 2.0 (extension id: `org.xwiki.contrib:xwiki-batchimport-application`)
+* FarmTools version 2.3 (extension id: `org.xwiki.contrib.farmtools:application-farm-tools`)
 
 Custom code: 
 
