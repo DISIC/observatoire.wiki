@@ -81,7 +81,7 @@ If this is the first install of the 2.x version and it is an upgrade of an 1.x v
 * Query Generator and Query Macro, version 1.4.1 (extension id: `org.xwiki.contrib:application-querygenerator` )
   * edit rights on page Macros.QueryGenerator and give 'view' right only to Admin group (local admin group)
 * AppWithin Minutes Charts and Data, version 1.2.2 (extension id: `org.xwiki.contrib:appwithinminutes-charts` )
-* BatchImport version 1.3 (extension id: `org.xwiki.contrib:xwiki-batchimport-application`)
+* BatchImport version 2.0 (extension id: `org.xwiki.contrib:xwiki-batchimport-application`)
 
 Custom code: 
 
