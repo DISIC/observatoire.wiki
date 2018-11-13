@@ -12,7 +12,7 @@ Je consulte une démarche. Je peux soumettre un avis relatif à cette démarche.
 
 ## Soumission d'avis multiple.
 
-Je consulte une démarche. Je soumets un avis via le premier écran du formulaire (éventuellement en ajoutant un paramètre dans l'URL, par exemple "?nd_source=service-public.fr"). Je reviens sur la premier écran du formulaire en utilisant le bouton "Page précédente" de mon navigateur (et éventuellement je recharge la page). Les nouvelles réponses fournies ne doivent pas créer un nouvel avis mais mettre à jour l'avis existant (dés lors qu'il s'agit effectivement de la même démarche et de la même session). Cf ticket #288.
+Je consulte une démarche. Je soumets un avis via le premier écran du formulaire (éventuellement en ajoutant un paramètre dans l'URL, par exemple "?nd_source=service-public.fr"). Je reviens sur le premier écran du formulaire en utilisant le bouton "Page précédente" de mon navigateur (et éventuellement je recharge la page). Les nouvelles réponses fournies ne doivent pas créer un nouvel avis mais mettre à jour l'avis existant (dés lors qu'il s'agit effectivement de la même démarche et de la même session). Cf ticket #288.
 
 ## Soumission de nouvelle démarche
 
