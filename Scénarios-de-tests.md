@@ -10,6 +10,10 @@ Je soumets à la recherche le mot clé "conflit". Je dois obtenir plus d'une cen
 
 Je consulte une démarche. Je peux soumettre un avis relatif à cette démarche.
 
+## Soumission d'avis multiple.
+
+Je consulte une démarche. Je soumets un avis via le premier écran du formulaire. Je reviens sur la premier écran du formulaire en utilisant le bouton "Page précédente" de mon navigateur (et éventuellement je recharge la page). Les nouvelles réponses fournies ne doivent pas créer un nouvel avis mais mettre à jour l'avis existant (dés lors qu'il s'agit effectivement de la même démarche et de la même session). Cf ticket #288.
+
 ## Soumission de nouvelle démarche
 
 J'effectue une recherche. Je peux cliquer sur "Ajouter une démarche manquante". La démarche soumise apparaît avec un fond strié. Je peux soumettre un avis associé à cette nouvelle démarche. D'autres personnes peuvent soumettre un avis relatif à cette démarche, auquel cas un message d'avertissement leur est affiché.
