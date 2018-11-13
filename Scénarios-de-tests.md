@@ -10,9 +10,15 @@ Je soumets à la recherche le mot clé "conflit". Je dois obtenir plus d'une cen
 
 Je consulte une démarche. Je peux soumettre un avis relatif à cette démarche.
 
-## Soumission d'avis multiple.
+## Soumission d'avis multiples pour une même démarche
 
 Je consulte une démarche. Je soumets un avis via le premier écran du formulaire (éventuellement en ajoutant un paramètre dans l'URL, par exemple "?nd_source=service-public.fr"). Je reviens sur le premier écran du formulaire en utilisant le bouton "Page précédente" de mon navigateur (et éventuellement je recharge la page). Les nouvelles réponses fournies ne doivent pas créer un nouvel avis mais mettre à jour l'avis existant (dés lors qu'il s'agit effectivement de la même démarche et de la même session). Cf ticket #288.
+
+## Soumission d'avis relatifs depuis plusieurs onglets
+
+J'ouvre deux onglets dans mon navigateur, correspondant à deux pages de démarches distinctes. Je soumets un avis pour chaque démarche, mais de façon intriquée : j'avance d'une étape dans un formulaire, puis d'une étape dans l'autre, etc. jusqu'au dernier écran.
+
+Résultat attendu : les avis relatifs à chacune des deux démarches sont bien pris en compte tels que soumis, il n'y a pas d'entrecroisement des valeurs.
 
 ## Soumission de nouvelle démarche
 
