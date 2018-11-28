@@ -1,4 +1,4 @@
-## Recherche
+## Mode non authentifié
 
 ### Suggestions de recherche
 
@@ -8,8 +8,6 @@ Je saisis un mot clé dans la barre de recherche. J'obtiens une liste de suggest
 
 Je soumets à la recherche le mot clé "conflit". Je dois obtenir plus d'une centaine de résultats : sont affichées toutes les démarches associées à l'événement de vie "Je fais face à un litige / à un conflit".
 
-## Démarches
-
 ### Soumission de nouvelle démarche
 
 J'effectue une recherche. Je peux cliquer sur "Ajouter une démarche manquante". La démarche soumise apparaît avec un fond strié. Je peux soumettre un avis associé à cette nouvelle démarche. D'autres personnes peuvent soumettre un avis relatif à cette démarche, auquel cas un message d'avertissement leur est affiché.
@@ -17,24 +15,6 @@ J'effectue une recherche. Je peux cliquer sur "Ajouter une démarche manquante".
 ### Téléchargement du tableau des démarches
 
 En cliquant sur le bouton "Tableau de bord" je peux visualiser le tableau des démarches et télécharger celui-ci au format CSV compatible Microsfoft Excel.
-
-### Pré-filtrage du tableau des démarches
-
-Une fois identifié, je clique sur le bouton "Démarches" de la page d'accueil. Le tableau des démarches doit être pré-filtré sur les directions auxquelles j'appartiens.
-
-### Ajout de commentaires à une démarche
-
-Une fois identifié, je peux ajouter des commentaires à une démarche.
-
-### Partage d'une démarche par mail
-
-Une fois identifié : depuis la page d'une démarche, je peux partager un lien vers la page de la démarche en cliquant sur le bouton en haut à droite, sous-menu "Partager par mail".
-
-### Suppression d'une démarche
-
-Une fois identifié, je peux supprimer une démarche.
-
-## Avis
 
 ### Soumission d'avis
 
@@ -52,27 +32,53 @@ Résultat attendu : les avis relatifs à chacune des deux démarches sont bien p
 
 ### Consultation des avis associés à une démarche
 
-Une fois identifié, je me rends sur la page d'une démarche. Trois onglets sont disponibles : celui de présentation de la démarche, celui de présentation des avis associés à cette démarche, celui de soumission d'un nouvel avis.
+Une fois identifié, je me rends sur la page d'une démarche. Plusieurs onglets sont disponibles : celui de présentation de la démarche, celui de présentation des avis associés à cette démarche, celui de soumission d'un nouvel avis et celui des statistiques d'avis.
 
 Exemple : sélectionner une démarche présente sur la page d'accueil.
 
+### Téléchargement des avis associés à une démarche
+
+Depuis l'onglet "Tous les avis", je peux télécharger au format CSV la liste des avis associés à la démarche courante.
+
+### Statistiques d'avis
+
+Si je calcule les statistiques à partir du fichier CSV téléchargé, j'obtiens les mêmes résultats que les statistiques affichées dans l'onglet "Tous les avis".
+
+## Mode authentifié simple
+
+### Pré-filtrage du tableau des démarches
+
+Une fois identifié, je clique sur le bouton "Démarches" de la page d'accueil. Le tableau des démarches doit être pré-filtré sur les directions auxquelles j'appartiens.
+
+### Ajout de commentaires à une démarche
+
+Une fois identifié, je peux ajouter des commentaires à une démarche.
+
+### Partage d'une démarche par mail
+
+Une fois identifié : depuis la page d'une démarche, je peux partager un lien vers la page de la démarche en cliquant sur le bouton en haut à droite, sous-menu "Partager par mail".
+
+### Suppression d'une démarche
+
+Une fois identifié, je peux supprimer une démarche.
+
 ### Téléchargement du tableau de tous les avis
 
-Depuis la pages "/Avis/" je peux télécharger la liste de tous les avis en cliquant sur le bouton "Export Excel". Si et seulement si je suis administrateur, le fichier contient la colonne des e-mails saisis pas les internautes.
+Depuis la page "/Avis/", je peux télécharger la liste de tous les avis en cliquant sur le bouton "Export Excel". Si et seulement si je suis administrateur, le fichier contient la colonne des e-mails saisis par les internautes.
 
-## Administration
+### Édition d'avis
+
+Une fois identifié, depuis la page d'un avis, je peux éditer cet avis et le réaffecter à une autre démarche via un champ de suggestion permettant une recherche parmi les démarches existantes.
 
 ### Protection de l'accès aux profils utilisateurs
 
-Si je ne suis pas identifié, je ne suis pas autorisé à accéder aux profils des utilisateurs enregistrés.
+Si et seulement si je suis identifié, je suis autorisé à accéder aux profils des utilisateurs enregistrés.
+
+## Mode administrateur
 
 ### Masquage des boutons d'actions sur la page de recherche
 
 Les boutons d'actions de la page de recherche ('Main.Search') ne sont affichés qu'aux administrateurs qui sont en plus "utilisateurs avancés".
-
-## Édition d'avis
-
-Une fois identifié, depuis la page d'un avis, je peux éditer cet avis et le réaffecter à une autre démarche via un champ de suggestion permettant une recherche parmi les démarches existantes.
 
 ### Accès restreint en modification aux données ministères, directions, publics, événements
 
@@ -82,6 +88,6 @@ Une fois identifié, si je ne suis pas administrateur, je ne peux pas modifier l
 
 ### Tests de navigateurs
 
-- Penser aux tests IE. 
+- Tests IE. 
 - Compatibilité navigateurs assurée par la version XWiki utilisée : Chrome: 63/64, Firefox: 57/58, Edge: 16, IE: 11. Il faut s'assurer que les développements spécifiques effectués sur la version de base n'apportent pas d'incompatibilité avec ces version. Chrome, Firefox et Edge ne devraient pas poser de problème, en revanche il est possible que IE en pose.
 
