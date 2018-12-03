@@ -14,11 +14,15 @@ J'effectue une recherche. Je peux cliquer sur "Ajouter une démarche manquante".
 
 ### Téléchargement du tableau des démarches
 
-En cliquant sur le bouton "Tableau de bord" je peux visualiser le tableau des démarches et télécharger celui-ci au format CSV compatible Microsfoft Excel.
+En cliquant sur le bouton "Tableau de bord" je peux visualiser le tableau des démarches et télécharger celui-ci au format CSV compatible Microsoft Excel.
 
 ### Soumission d'avis
 
 Je consulte une démarche. Je peux soumettre un avis relatif à cette démarche.
+
+### Soumission d'avis relatif à la démarche "France Connect"
+
+Si je soumets un avis relatif à la démarche "France Connect", seuls le premier et le dernier écran du formulaire me sont présentés : je peux seulement donner mon avis global sur la démarche.
 
 ### Soumission d'avis multiples pour une même démarche
 
