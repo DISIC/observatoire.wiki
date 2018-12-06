@@ -82,7 +82,7 @@ If this is the first install of the 2.x version and it is an upgrade of an 1.x v
   * edit rights on page Macros.QueryGenerator and give 'view' right only to Admin group (local admin group)
 * AppWithin Minutes Charts and Data, version 1.2.2 (extension id: `org.xwiki.contrib:appwithinminutes-charts`
 * OpenCSV (for exporting data in CSV): `com.opencsv:opencsv` version 3.10
-* Chart.js Integration ( `org.xwiki.contrib:application-chartjs-ui` ), version 1.1, and add the following fix in ChartJS.WebHome:JavaScriptExtension
+* Chart.js Integration ( `org.xwiki.contrib:application-chartjs-ui` ), version 1.1, and add the following fix toChartJS.WebHome:JavaScriptExtension (by replacing the corresponding lines):
 
 ```
       } else if (options.plugins.datalabels && options.percent) {
