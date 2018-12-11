@@ -27,4 +27,4 @@ Pour créer un lien vers la démarche "Attestation d'accessibilité pour un éta
 
 En assemblant tout, cf. règles d'écriture d'URLs, on obtient: 
 
-```https://nosdemarches.gouv.fr/Demarches/1799?nd_mode=en-ligne-enti%C3%A8rement&nd_source=d%C3%A9marches-simplifi%C3%A9es```
+[https://nosdemarches.gouv.fr/Demarches/1799?nd_mode=en-ligne-enti%C3%A8rement&nd_source=d%C3%A9marches-simplifi%C3%A9es](https://nosdemarches.gouv.fr/Demarches/1799?nd_mode=en-ligne-enti%C3%A8rement&nd_source=d%C3%A9marches-simplifi%C3%A9es)
