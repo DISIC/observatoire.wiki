@@ -40,6 +40,7 @@ The following additional settings are required by the project:
   * Remove `xwiki-platorm-search-solr-api-9.11.3.jar` from that folder
 
 * Deploy the tools-api-<version>.jar, built or released from module extensions/tools/tools-api in WEB-INF/lib
+  * for first install of a 2.4+ version: remove the avis-stats jar from WEB-INF/lib
 
 * Deploy the excel plugin in WEB-INF/lib as follows:
   * download the excel plugin jar from http://maven.xwiki.org/releases/org/xwiki/contrib/xwiki-plugin-excel/1.1/xwiki-plugin-excel-1.1.jar and copy it in WEB-INF/lib
