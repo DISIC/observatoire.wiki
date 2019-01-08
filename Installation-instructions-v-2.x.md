@@ -21,14 +21,12 @@ The following additional settings are required by the project:
 * **Only for migration from 1.x** : before configuring the war as described below, modify the wiki aliases on the wiki, as follows (in the configuration of the wikis, accessible from the wikis index):
   * main wiki needs to have the URL of the server as alias (e.g. nosdemarches.gouv.fr or wikidemarches.devxwiki.com)
   * all subwikis (wikidemarches and wikidemat) need to have their subwiki id as alias
-* Deploy XWiki to the webapps/ROOT instead of webapps/xwiki and modify WEB-INF/xwiki.cfg 
-  * Uncomment xwiki.webapppath=
-  * Uncomment xwiki.defaultweb=Main
-  * Configure xwiki.showviewaction=0
-  * xwiki.virtual.usepath property needs to be commented out (which means it will get its default value, 1)
-  * xwiki.authentication.cookiedomains property needs to be commented out
-  * Install the file urlrewrite.xml from the folder `web/src/main/webapp/WEB-INF/` in the sources in WEB-INF of the war
-
+* Deploy XWiki to the webapps/ROOT instead of webapps/xwiki and copy ```xwiki.cfg```, ```xwiki.properties``` and ```urlrewrite.xml``` from the sources from [web/src/main/webapp/WEB-INF](https://github.com/DISIC/wikidemarches/tree/master/web/src/main/webapp/WEB-INF) into the WEB-INF folder of the deployment. Then perform the following configurations:
+  * in ```xwiki.cfg``` :
+    * set ```xwiki.authentication.validationKey``` and ```xwiki.authentication.encryptionKey``` to safely generated random keys
+  * in ```xwiki.properties``` :
+    * set ```environment.permanentDirectory``` to the value corresponding to the current instance
+    * set ```openoffice.homePath``` to the value corresponding to the current instance
 * Deploy `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` as follows:
   * Checkout `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` from the bin folder of the wikidemarches git repository
   * Copy and paste this jar into the WEB-INF/lib folder of the webapp
