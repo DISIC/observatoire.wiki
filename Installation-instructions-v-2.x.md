@@ -22,7 +22,9 @@ The following additional settings are required by the project:
   * main wiki needs to have the URL of the server as alias (e.g. nosdemarches.gouv.fr or wikidemarches.devxwiki.com)
   * all subwikis (wikidemarches and wikidemat) need to have their subwiki id as alias
 * Deploy XWiki to the webapps/ROOT instead of webapps/xwiki and copy ```xwiki.cfg```, ```xwiki.properties``` and ```urlrewrite.xml``` from the sources from [web/src/main/webapp/WEB-INF](https://github.com/DISIC/wikidemarches/tree/master/web/src/main/webapp/WEB-INF) into the WEB-INF folder of the deployment. Then perform the following configurations:
-  * **for the first install of a 2.5+ version**: install OpenId authenticator extension first, see "Extensions to be installed on main wiki" lower in this document
+  * **for the first install of a 2.5+ version**: 
+    * install OpenId authenticator extension first, see "Extensions to be installed on main wiki" lower in this document
+    * for all user accounts that need to be preserved between the current server and the Open Id provider server that will be configured in xwiki.properties, an object of type `XWiki.OIDC.UserClass` should be added in the user profile, with property `subject` set to the fullname of the corresponding user on the OpenId provider server and the field `issuer` set to the URL of the OpenId provider server address
   * in ```xwiki.cfg``` :
     * set ```xwiki.authentication.validationKey``` and ```xwiki.authentication.encryptionKey``` to safely generated random keys
   * in ```xwiki.properties``` :
