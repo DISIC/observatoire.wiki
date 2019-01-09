@@ -31,6 +31,7 @@ The following additional settings are required by the project:
     * set ```environment.permanentDirectory``` to the value corresponding to the current instance
     * set ```openoffice.homePath``` to the value corresponding to the current instance
     * configure the Open Id authentication provider in property ```oidc.xwikiprovider```
+      * make sure that there is a group called NosdemarchesMinisteresGroup on the Open Id authentication provider server, and that it's filled with all users that have the role "Ministeres". If this group is called otherwise on the provider server, the oidc groups mapping should be updated.
 * Deploy `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` as follows:
   * Checkout `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` from the bin folder of the wikidemarches git repository
   * Copy and paste this jar into the WEB-INF/lib folder of the webapp
