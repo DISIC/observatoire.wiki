@@ -79,7 +79,7 @@ If this is the first install of the 2.x version and it is an upgrade of an 1.x v
 
 ### Extensions to be installed:
 
-* XWiki Livetable Excel Export Macro, version 2.0 (extension id: `org.xwiki.contrib:xwiki-livetable-excel-export-macro`)
+* XWiki Livetable Exporter Macro, version 3.0 (extension id: `org.xwiki.contrib:xwiki-livetable-exporter-macro`)
 * UIN Script Service (for creating new Avis): `org.xwiki.contrib:api-uin-scriptservice` version 2.0
 * Open Sans font as webjar: Using advanced search, install the following extension `org.webjars.bower:open-sans` version 1.1.0
 * Query Generator and Query Macro, version 1.4.1 (extension id: `org.xwiki.contrib:application-querygenerator` )
