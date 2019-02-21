@@ -68,6 +68,11 @@ The following additional settings are required by the project:
     RewriteRule "^/bin/Main/$" "/" [L,R]
     RewriteRule "^/Main/$" "/" [L,R]
 ```
+* The Apache ProxyTimeout parameter should be set to 600 seconds or more (otherwise, long requests fired by livetable downloads will result in a server timeout error):
+
+```
+ProxyTimeout 600
+```
 
 ## Main wiki
 
