@@ -92,7 +92,3 @@ Custom code:
 * Using Administration->Content->Import, import the artifact xwiki-dinsic-wikidemarches-wikis-main-upgrade-<version>.xar
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 * Manually upgrade the non-upgradable pages that were modified since last install
-
-### Configuration
-
-* Using Administration > E-mail, configure the address used in the "from" field of notification e-mails : info@monavis.numerique.gouv.fr
