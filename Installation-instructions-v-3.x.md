@@ -56,6 +56,19 @@ The following additional settings are required by the project:
     RewriteRule "^/bin/Main/$" "/" [L,R]
     RewriteRule "^/Main/$" "/" [L,R]
 ```
+### Deployment of static ressources
+Add the following in the apache configuration:
+
+Just before the <Location settings:
+```
+Alias "/monavis-static" /var/www/monavis-static
+```
+
+At the end of the file, before ProxyPass /:
+```
+ProxyPass /monavis-static !
+```
+Copy the folder ```static``` from the sources to the location ```/var/www/monavis-static``` on the server.
 
 ## Main wiki
 
