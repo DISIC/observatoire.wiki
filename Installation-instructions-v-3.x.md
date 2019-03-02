@@ -59,7 +59,7 @@ The following additional settings are required by the project:
 ### Deployment of static ressources
 Add the following in the apache configuration:
 
-Just before the <Location settings:
+Just after the ErrorDocument settings:
 ```
 Alias "/monavis-static" /var/www/monavis-static
 ```
@@ -68,7 +68,7 @@ At the end of the file, before ProxyPass /:
 ```
 ProxyPass /monavis-static !
 ```
-Copy the folder ```static``` from the sources to the location ```/var/www/monavis-static``` on the server.
+Copy the folder ```static``` from the sources to the location ```/var/www/monavis-static``` on the server. Change owner to folder and subfolders to www-data.
 
 ## Main wiki
 
