@@ -103,7 +103,7 @@ Custom code:
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 * Manually upgrade the non-upgradable pages that were modified since last install
 
-#### Migration de 2.x à 3.x
+#### Migration from 2.x to 3.x
 The following migrations are to be executed for the first install of a 3.x version on top of a 2.x version:
 * Users migration
   * Go to Administration.GroupFiller
