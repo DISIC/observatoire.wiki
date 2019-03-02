@@ -72,9 +72,6 @@ Copy the folder ```static``` from the sources to the location ```/var/www/monavi
 
 ## Main wiki
 
-**Important note about user management : For all users created on the main wiki, only XWikiAllGroup and the user itself must have view access on the user profile page (to prevent guest from viewing). A script to automatize this for already created users is available, starting with version 2.0, in Administration.RestrictUsersRights .**
-
-
 ### Extensions to be installed:
 
 * XWiki Livetable Exporter Macro, version 3.0 (extension id: `org.xwiki.contrib:xwiki-livetable-exporter-macro`)
@@ -105,3 +102,11 @@ Custom code:
 * Using Administration->Content->Import, import the artifact xwiki-dinsic-wikidemarches-wikis-main-upgrade-<version>.xar
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 * Manually upgrade the non-upgradable pages that were modified since last install
+
+#### Migration de 2.x à 3.x
+The following migrations are to be executed for the first install of a 3.x version on top of a 2.x version:
+* Users migration
+  * Go to Administration.GroupFiller
+  * select the group XWiki.AdministrateursMinisteriels
+  * hit preview and execute
+  * any change wrt to the script's result can be done manually after (add extra users or remove extra users)
