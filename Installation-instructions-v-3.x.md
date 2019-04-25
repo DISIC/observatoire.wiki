@@ -112,5 +112,5 @@ The following migrations are to be executed for the first install of a 3.x versi
   * any change wrt to the script's result can be done manually after (add extra users or remove extra users)
 
 #### Migration to M9
-* Create ministry entry for "Ministeres.MECT": demarches previously affiliated to MCT MTES will be reaffected to MECT.
+
 * Go to page "Demarches.Admin.M9-DataMigrator": this page allows to fill in some of the new demarche properties defined in the scope of M9 with values of properties that became obsolete during the same iteration. Hit each button one after another, preview the list of demarches that will get updated, confirm each operation and check that the result is as expected.
