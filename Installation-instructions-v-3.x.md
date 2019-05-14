@@ -113,5 +113,10 @@ The following migrations are to be executed for the first install of a 3.x versi
 
 #### Migration to M9
 * Remove space page CM.WebHome and its descendants (containing the code and the data for champs ministériels), as agreed on in #558
-* Create entry Ministeres.MECT "Ministères chargés de l’écologie et de la cohésion des territoires": demarches previously affiliated to MCT or MTES will be reaffiliated to MECT by the script below.
-* Go to page "Demarches.Admin.M9-DataMigrator": this page allows 1) to fill in some of the new demarche properties defined in the scope of M9 with values of properties that became obsolete, 2) remove the obsolete properties. Hit each button one after another, preview the list of demarches that will get updated, confirm each operation and check that the result is as expected.
+* Create entry "Ministeres.MTES-MCT" "Écologie / cohésion des territoires" so that demarches previously affiliated to MCT or MTES will be reaffiliated to this new entry.
+* Go to page "Demarches.Admin.M9-DataMigrator": hit each button, then confirm, except button titled "Remove deprecated properties"
+* Install the following extensions (or update them to the specified version if already present):
+  * xwiki-batchimport-application version 2.3 via the extension manager
+  * xwiki-batchimport-postprocessors version 2.3 via the extension manager
+  * xwiki-dinsic-wikidemarches-extensions-batch-imports-ui 3.2 by deploying the xar and the jar it depends on (xwiki-dinsic-wikidemarches-extensions-batch-imports-api version 3.2)
+  * tools-api 3.2 by deploying the jar
