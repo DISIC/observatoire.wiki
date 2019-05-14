@@ -120,3 +120,4 @@ The following migrations are to be executed for the first install of a 3.x versi
   * xwiki-batchimport-postprocessors version 2.3 via the extension manager
   * xwiki-dinsic-wikidemarches-extensions-batch-imports-ui 3.2 by deploying the xar and the jar it depends on (xwiki-dinsic-wikidemarches-extensions-batch-imports-api version 3.2)
   * tools-api 3.2 by deploying the jar
+* Go to page "Administration.TopDemarchesImport", upload the top démarches file and proceed with its batch import.
