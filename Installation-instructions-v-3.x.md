@@ -111,13 +111,21 @@ The following migrations are to be executed for the first install of a 3.x versi
   * hit preview and execute
   * any change wrt to the script's result can be done manually after (add extra users or remove extra users)
 
-#### Migration to M9
+#### Data migration for 3.2
+The following operations need to be done upon upgrade to a 3.2+ version from a previous version:
 * Remove space page CM.WebHome and its descendants (containing the code and the data for champs ministériels), as agreed on in #558
 * Create entry "Ministeres.MTES-MCT" "Écologie / cohésion des territoires" so that demarches previously affiliated to MCT or MTES will be reaffiliated to this new entry.
 * Go to page "Demarches.Admin.M9-DataMigrator": hit each button, then confirm, except button titled "Remove deprecated properties"
-* Install the following extensions (or update them to the specified version if already present):
-  * xwiki-batchimport-application version 2.3 via the extension manager
-  * xwiki-batchimport-postprocessors version 2.3 via the extension manager
-  * xwiki-dinsic-wikidemarches-extensions-batch-imports-ui 3.2 by deploying the xar and the jar it depends on (xwiki-dinsic-wikidemarches-extensions-batch-imports-api version 3.2)
-  * tools-api 3.2 by deploying the jar
+
+#### Data import (whenever required)
+* Install the following jars, **in WEB-INF/lib** (or update them to the specified version if already present). Note: if these jars are installed with extension manager, remove them first from extension manager.
+  * opencsv api version 3.10 (the dependency of xwiki-batchimport-api v2.3)
+  * xwiki-batchimport-api, version 2.3
+  * xwiki-batchimport-postprocessors-listidentifier version 2.3
+  * xwiki-dinsic-wikidemarches-extensions-batch-imports-api version 3.2
+* Using extension manager in the UI, install:
+  * xwiki-batchimport-application version 2.3
+* Using the standard xar import: 
+  * xwiki-dinsic-wikidemarches-extensions-batch-imports-ui 3.2 
 * Go to page "Administration.TopDemarchesImport", upload the top démarches file and proceed with its batch import.
+
