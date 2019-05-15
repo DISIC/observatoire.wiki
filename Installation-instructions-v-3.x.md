@@ -117,7 +117,7 @@ The following operations need to be done upon upgrade to a 3.2+ version from a p
 * Create entry "Ministeres.MTES-MCT" "Écologie / cohésion des territoires" so that demarches previously affiliated to MCT or MTES will be reaffiliated to this new entry.
 * Go to page "Demarches.Admin.M9-DataMigrator": hit each button, then confirm, except button titled "Remove deprecated properties"
 
-#### Data import (whenever required)
+### Data import (whenever required)
 * Install the following jars, **in WEB-INF/lib** (or update them to the specified version if already present). Note: if these jars are installed with extension manager, remove them first from extension manager.
   * opencsv api version 3.10 (the dependency of xwiki-batchimport-api v2.3)
   * xwiki-batchimport-api, version 2.3
