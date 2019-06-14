@@ -122,11 +122,11 @@ The following operations need to be done upon upgrade to a 3.2+ version from a p
   * opencsv api version 3.10 (the dependency of xwiki-batchimport-api v2.3)
   * xwiki-batchimport-api, version 2.3
   * xwiki-batchimport-postprocessors-listidentifier version 2.3
-  * xwiki-dinsic-wikidemarches-extensions-batch-imports-api version 3.2
+  * xwiki-dinsic-wikidemarches-extensions-batch-imports-api version current version
 * Using extension manager in the UI, install:
   * xwiki-batchimport-application version 2.3
 * Using the standard xar import: 
-  * xwiki-dinsic-wikidemarches-extensions-batch-imports-ui 3.2 
+  * xwiki-dinsic-wikidemarches-extensions-batch-imports-ui current version
 * Go to page "Administration.TopDemarchesImport", upload the top démarches file and proceed with its batch import.
 * Go to page "Administration.TopDemarchesPingdomScoreImport", upload the file obtained from top démarches file (sheet with pingdom data) and proceed with its batch import.
 
