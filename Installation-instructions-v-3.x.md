@@ -130,4 +130,9 @@ The following operations need to be done upon upgrade to a 3.2+ version from a p
 * Go to page "Administration.TopDemarchesImport", upload the top démarches file and proceed with its batch import.
 * Go to page "Administration.TopDemarchesPingdomScoreImport", upload the file obtained from top démarches file (sheet with pingdom data) and proceed with its batch import.
 
+### Generate data for the observatoire dashboard (whenever required) - version 3.3
+TODO: fix this process
+This operation is to be executed whenever the data of the dashboard needs to be reftreshed from live platform data, e.g. after an import.
+* Go to page "Demarches.Code.Top" and click the button "Generate json data and attach it to this page".
+
 
