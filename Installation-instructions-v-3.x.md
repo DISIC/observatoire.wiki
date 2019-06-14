@@ -128,4 +128,6 @@ The following operations need to be done upon upgrade to a 3.2+ version from a p
 * Using the standard xar import: 
   * xwiki-dinsic-wikidemarches-extensions-batch-imports-ui 3.2 
 * Go to page "Administration.TopDemarchesImport", upload the top démarches file and proceed with its batch import.
+* Go to page "Administration.TopDemarchesPingdomScoreImport", upload the file obtained from top démarches file (sheet with pingdom data) and proceed with its batch import.
+
 
