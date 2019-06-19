@@ -82,6 +82,9 @@ Copy the folder ```static``` from the sources to the location ```/var/www/monavi
 * AppWithin Minutes Charts and Data, version 1.2.2 (extension id: `org.xwiki.contrib:appwithinminutes-charts`
 * OpenCSV (for exporting data in CSV): `com.opencsv:opencsv` version 3.10
 * Chart.js Integration ( `org.xwiki.contrib:application-chartjs-ui` ), version 1.1.6
+* org.webjars:datatables, version 1.10.19
+* org.webjars:requirejs-domready, version 2.0.1-2
+* org.webjars:require-css, version 0.1.7
 
 Custom code: 
 
@@ -132,7 +135,7 @@ The following operations need to be done upon upgrade to a 3.2+ version from a p
 
 ### Generate data for the observatoire dashboard (whenever required) - version 3.3
 TODO: fix this process
-This operation is to be executed whenever the data of the dashboard needs to be reftreshed from live platform data, e.g. after an import.
+This operation is to be executed whenever the data of the dashboard needs to be refreshed from live platform data, e.g. after an import.
 * Go to page "Demarches.Code.Top" and click the button "Generate json data and attach it to this page".
 
 
