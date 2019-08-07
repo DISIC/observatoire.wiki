@@ -85,6 +85,7 @@ Copy the folder ```static``` from the sources to the location ```/var/www/monavi
 * `org.webjars:datatables`, version 1.10.19
 * `org.webjars:requirejs-domready`, version 2.0.1-2
 * `org.webjars:require-css`, version 0.1.7
+* `org.xwiki.contrib.membership:application-membership-profile`, version 1.0.7
 
 Custom code: 
 
