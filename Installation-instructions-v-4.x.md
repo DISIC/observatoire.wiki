@@ -1,4 +1,4 @@
-These instructions explain how to install wikidemarches (nosdemarches / monavis), versions 4.x. 
+These instructions explain how to install wikidemarches (nosdemarches / monavis / observatoire), versions 4.x. 
 Dedicated paragraphs specify operations needed for an upgrade from 3.x. 
 Instructions are driven for and tested for an upgrade from 3.3 (not snapshot of 3.4).
 
