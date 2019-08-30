@@ -1,6 +1,6 @@
-These instructions explain how to install wikidemarches (nosdemarches / monavis), versions 3.x. 
-Dedicated paragraphs specify operations needed for an upgrade from 2.x. 
-Instructions are driven for and tested for an upgrade from 2.4 (not 2.5 or snapshot of 2.5).
+These instructions explain how to install wikidemarches (nosdemarches / monavis), versions 4.x. 
+Dedicated paragraphs specify operations needed for an upgrade from 3.x. 
+Instructions are driven for and tested for an upgrade from 3.3 (not snapshot of 3.4).
 
 This project is built to run on top of XWiki Standard , version 9.11.3 - see http://www.xwiki.org .
 
@@ -107,20 +107,6 @@ Custom code:
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 * Manually upgrade the non-upgradable pages that were modified since last install
 
-#### Migration from 2.x to 3.x
-The following migrations are to be executed for the first install of a 3.x version on top of a 2.x version:
-* Users migration
-  * Go to Administration.GroupFiller
-  * select the group XWiki.AdministrateursMinisteriels
-  * hit preview and execute
-  * any change wrt to the script's result can be done manually after (add extra users or remove extra users)
-
-#### Data migration for 3.2
-The following operations need to be done upon upgrade to a 3.2+ version from a previous version:
-* Remove space page CM.WebHome and its descendants (containing the code and the data for champs ministériels), as agreed on in #558
-* Create entry "Ministeres.MTES-MCT" "Écologie / cohésion des territoires" so that demarches previously affiliated to MCT or MTES will be reaffiliated to this new entry.
-* Go to page "Demarches.Admin.M9-DataMigrator": hit each button, then confirm, except button titled "Remove deprecated properties"
-
 ### Data import (whenever required)
 * Install the following jars, **in WEB-INF/lib** (or update them to the specified version if already present). Note: if these jars are installed with extension manager, remove them first from extension manager.
   * opencsv api version 3.10 (the dependency of xwiki-batchimport-api v2.3)
@@ -134,7 +120,7 @@ The following operations need to be done upon upgrade to a 3.2+ version from a p
 * Go to page "Administration.TopDemarchesImport", upload the top démarches file and proceed with its batch import.
 * Go to page "Administration.TopDemarchesPingdomScoreImport", upload the file obtained from top démarches file (sheet with pingdom data) and proceed with its batch import.
 
-### Generate data for the observatoire dashboard (whenever required) - version 3.3
+### Generate data for the observatoire dashboard (whenever required)
 TODO: fix this process
 This operation is to be executed whenever the data of the dashboard needs to be refreshed from live platform data, e.g. after an import.
 * Go to page "Demarches.Code.Top" and click the button "Generate json data and attach it to this page".
