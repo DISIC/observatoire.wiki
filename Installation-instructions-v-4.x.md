@@ -61,14 +61,14 @@ Add the following in the apache configuration:
 
 Just after the ErrorDocument settings:
 ```
-Alias "/monavis-static" /var/www/monavis-static
+Alias "/static" /var/www/static
 ```
 
 At the end of the file, before ProxyPass /:
 ```
-ProxyPass /monavis-static !
+ProxyPass /static !
 ```
-Copy the folder ```static``` from the sources to the location ```/var/www/monavis-static``` on the server. Change owner to folder and subfolders to www-data.
+Copy the folder ```static``` from the sources to the location ```/var/www/static``` on the server. Change owner to folder and subfolders to www-data.
 
 ## Main wiki
 
