@@ -43,7 +43,7 @@ The following additional settings are required by the project:
 ## Apache configuration
 
 * This project runs on a standard Apache configuration, which needs to serve the file from  [robots-public.txt](https://github.com/DISIC/wikidemarches/blob/master/web/robots-public.txt) as robots.txt .
-* The Apache configuration should pass requests to tomcat for / and should include some specific redirections described below
+* The Apache configuration should pass requests to tomcat for / and should include some specific redirections described below. TODO: fix this documentation to illustrate the actual redirects and setup.
 
 ```
     RewriteEngine On
