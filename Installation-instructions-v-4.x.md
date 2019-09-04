@@ -43,18 +43,51 @@ The following additional settings are required by the project:
 ## Apache configuration
 
 * This project runs on a standard Apache configuration, which needs to serve the file from  [robots-public.txt](https://github.com/DISIC/wikidemarches/blob/master/web/robots-public.txt) as robots.txt .
-* The Apache configuration should pass requests to tomcat for / and should include some specific redirections described below. TODO: fix this documentation to illustrate the actual redirects and setup.
+* The Apache configuration should pass requests to tomcat for / and include the following configurations:
+** serve ```observatoire.numerique.gouv.fr``` with https and have ```voxusagers.numerique.gouv.fr``` and ```cerfa.numerique.gouv.fr``` as aliases, as well as the legacy domain names ```nosdemarches.gouv.fr``` and ```monavis.numerique.gouv.fr```
+** include the specific redirections described below:
 
 ```
     RewriteEngine On
-    RewriteCond %{HTTP_HOST} !^nosdemarches.gouv.fr
-    RewriteRule ^/?(.*) https://nosdemarches.gouv.fr/$1 [R,L]
 
-    RewriteRule "/robots.txt$" "/robots-public.txt" [L,PT]
+    # Backwards compat: All nosdemarches redirects to monavis
+    RewriteCond %{HTTP_HOST} "nosdemarches.gouv.fr"
+    RewriteRule ^/(.*)$ http://monavis.numerique.gouv.fr/$1 [R,L,NE]
+
+    # Voxusagers homepage and login redirect to observatoire
+    RewriteCond %{HTTP_HOST} "voxusagers.numerique.gouv.fr"
+    RewriteRule ^/$ http://observatoire.numerique.gouv.fr/ [R,L,NE]
+    RewriteCond %{HTTP_HOST} "voxusagers.numerique.gouv.fr"
+    RewriteRule ^/login(.*) http://observatoire.numerique.gouv.fr/ [R,L,NE]
+
+    # Backwards compat for button ressources: Legacy monavis URLs: all view-mode=formulaire-avis go to voxusagers
+    RewriteCond %{HTTP_HOST} "monavis.numerique.gouv.fr"
+    RewriteCond %{QUERY_STRING} view-mode=formulaire-avis
+    RewriteRule ^/(.*)$ http://voxusagers.numerique.gouv.fr/$1 [R,L,NE]
+
+    # Backwards compat for button ressources: Legacy nosdemarches URLs avis form URLs but which don't contain view-mode=formulaire-avis but contain nd_mode (and will also contain nd_source in practice) go to voxusagers
+    RewriteCond %{HTTP_HOST} "monavis.numerique.gouv.fr"
+    RewriteCond %{QUERY_STRING} nd_mode
+    RewriteRule ^/(.*)$ http://voxusagers.numerique.gouv.fr/$1 [R,L,NE]
+
+    # Backwards compat for button ressources: all static ressources of monavis are now voxusagers ressources, with the new static ressources path
+    RewriteCond %{HTTP_HOST} "monavis.numerique.gouv.fr"
+    RewriteRule ^/monavis-static/(.*)$ http://voxusagers.numerique.gouv.fr/static/$1 [R,L,NE]
+
+    # Backwards compat: all other monavis URLs (which haven't matched above, so they're not button ressources) go to observatoire
+    RewriteCond %{HTTP_HOST} "monavis.numerique.gouv.fr"
+    RewriteRule ^/(.*)$ http://observatoire.numerique.gouv.fr/$1 [R,L,NE]
+
+    # Homepage is displayed as / whichever its actual address is
     RewriteRule "^/$" "/bin/view/Main/" [L,PT]
     RewriteRule "^/bin/view/Main/$" "/" [L,R]
     RewriteRule "^/bin/Main/$" "/" [L,R]
     RewriteRule "^/Main/$" "/" [L,R]
+
+    # Workaround issue with an accented character being improperly encoded / handled by IE and sent as messed up value
+    # This workaround can be removed if no requests are coming with the messed up character anymore, since we now encode properly all characters in the URLs and URLs are full ASCII. Check access logs before removing
+    RewriteCond %{QUERY_STRING} ^nd_source=service-public.fr&nd_mode=en-ligne-enti.rement
+    RewriteRule "^(.*)$" $1?nd_source=service-public.fr&nd_mode=en-ligne-entièrement [R,L]
 ```
 ### Deployment of static ressources
 Add the following in the apache configuration:
