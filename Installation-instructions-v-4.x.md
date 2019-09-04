@@ -44,8 +44,8 @@ The following additional settings are required by the project:
 
 * This project runs on a standard Apache configuration, which needs to serve the file from  [robots-public.txt](https://github.com/DISIC/wikidemarches/blob/master/web/robots-public.txt) as robots.txt .
 * The Apache configuration should pass requests to tomcat for / and include the following configurations:
-** serve ```observatoire.numerique.gouv.fr``` with https and have ```voxusagers.numerique.gouv.fr``` and ```cerfa.numerique.gouv.fr``` as aliases, as well as the legacy domain names ```nosdemarches.gouv.fr``` and ```monavis.numerique.gouv.fr```
-** include the specific redirections described below:
+ - serve ```observatoire.numerique.gouv.fr``` with https and have ```voxusagers.numerique.gouv.fr``` and ```cerfa.numerique.gouv.fr``` as aliases, as well as the legacy domain names ```nosdemarches.gouv.fr``` and ```monavis.numerique.gouv.fr```
+ - include the specific redirections described below: 
 
 ```
     RewriteEngine On
