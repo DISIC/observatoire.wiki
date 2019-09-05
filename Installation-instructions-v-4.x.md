@@ -52,31 +52,31 @@ The following additional settings are required by the project:
 
     # Backwards compat: All nosdemarches redirects to monavis
     RewriteCond %{HTTP_HOST} "nosdemarches.gouv.fr"
-    RewriteRule ^/(.*)$ http://monavis.numerique.gouv.fr/$1 [R,L,NE]
+    RewriteRule ^/(.*)$ https://monavis.numerique.gouv.fr/$1 [R,L,NE]
 
     # Voxusagers homepage and login redirect to observatoire
     RewriteCond %{HTTP_HOST} "voxusagers.numerique.gouv.fr"
-    RewriteRule ^/$ http://observatoire.numerique.gouv.fr/ [R,L,NE]
+    RewriteRule ^/$ https://observatoire.numerique.gouv.fr/ [R,L,NE]
     RewriteCond %{HTTP_HOST} "voxusagers.numerique.gouv.fr"
-    RewriteRule ^/login(.*) http://observatoire.numerique.gouv.fr/ [R,L,NE]
+    RewriteRule ^/login(.*) https://observatoire.numerique.gouv.fr/ [R,L,NE]
 
     # Backwards compat for button ressources: Legacy monavis URLs: all view-mode=formulaire-avis go to voxusagers
     RewriteCond %{HTTP_HOST} "monavis.numerique.gouv.fr"
     RewriteCond %{QUERY_STRING} view-mode=formulaire-avis
-    RewriteRule ^/(.*)$ http://voxusagers.numerique.gouv.fr/$1 [R,L,NE]
+    RewriteRule ^/(.*)$ https://voxusagers.numerique.gouv.fr/$1 [R,L,NE]
 
     # Backwards compat for button ressources: Legacy nosdemarches URLs avis form URLs but which don't contain view-mode=formulaire-avis but contain nd_mode (and will also contain nd_source in practice) go to voxusagers
     RewriteCond %{HTTP_HOST} "monavis.numerique.gouv.fr"
     RewriteCond %{QUERY_STRING} nd_mode
-    RewriteRule ^/(.*)$ http://voxusagers.numerique.gouv.fr/$1 [R,L,NE]
+    RewriteRule ^/(.*)$ https://voxusagers.numerique.gouv.fr/$1 [R,L,NE]
 
     # Backwards compat for button ressources: all static ressources of monavis are now voxusagers ressources, with the new static ressources path
     RewriteCond %{HTTP_HOST} "monavis.numerique.gouv.fr"
-    RewriteRule ^/monavis-static/(.*)$ http://voxusagers.numerique.gouv.fr/static/$1 [R,L,NE]
+    RewriteRule ^/monavis-static/(.*)$ https://voxusagers.numerique.gouv.fr/static/$1 [R,L,NE]
 
     # Backwards compat: all other monavis URLs (which haven't matched above, so they're not button ressources) go to observatoire
     RewriteCond %{HTTP_HOST} "monavis.numerique.gouv.fr"
-    RewriteRule ^/(.*)$ http://observatoire.numerique.gouv.fr/$1 [R,L,NE]
+    RewriteRule ^/(.*)$ https://observatoire.numerique.gouv.fr/$1 [R,L,NE]
 
     # Homepage is displayed as / whichever its actual address is
     RewriteRule "^/$" "/bin/view/Main/" [L,PT]
