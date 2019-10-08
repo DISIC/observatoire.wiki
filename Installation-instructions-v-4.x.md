@@ -25,6 +25,7 @@ The following additional settings are required by the project:
   * in ```xwiki.properties``` :
     * set ```environment.permanentDirectory``` to the value corresponding to the current instance
     * set ```openoffice.homePath``` to the value corresponding to the current instance
+    * if fetching data from Pingdom is needed, add ```pingdom.apitoken``` as a parameter, holding the api token obtained from pingdom
 * Deploy `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` as follows:
   * Checkout `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` from the bin folder of the wikidemarches git repository
   * Copy and paste this jar into the WEB-INF/lib folder of the webapp
