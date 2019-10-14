@@ -141,8 +141,8 @@ Custom code:
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 * Manually upgrade the non-upgradable pages that were modified since last install
 * Existing dashboard attachments upgrade from version 3.x
-  * Download existing JSON data from Demarches.Code.Top@data.json
-  * Download existing PDF file from observatoire.WebHome@observatoire-de-la-dematerialisation-juin-2019.pdf 
+  * Download existing JSON data from `Demarches.Code.Top@data.json`
+  * Download existing PDF file from `observatoire.WebHome@observatoire-de-la-dematerialisation-juin-2019.pdf` 
   * Edit the JSON file in UTF8 encoding and add the following property to the root object: `"metadata":{"date":"2019-06-30","schema":"1.0"}`
   * Create a named dashboard "2019-06-30" and attach the modified JSON file as "data.json" to it and the downloaded PDF as the dashboard PDF in the dashboard PDF dedicated field, using the XWiki attachment selector.
 
