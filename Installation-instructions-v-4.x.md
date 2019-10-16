@@ -116,10 +116,8 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
 * AppWithin Minutes Charts and Data, version 1.2.2 (extension id: `org.xwiki.contrib:appwithinminutes-charts`
 * OpenCSV (for exporting data in CSV): `com.opencsv:opencsv` version 3.10
 * Chart.js Integration ( `org.xwiki.contrib:application-chartjs-ui` ), version 1.1.6
-* `org.webjars.bowergithub.datatables:dist-datatables` version 1.10.19
-* `org.webjars.bowergithub.datatables:dist-datatables-datatables` version 1.10.19
-* `org.webjars.bowergithub.datatables:dist-datatables-fixedheader` version 3.1.5
-* `org.webjars.npm:datatables.net-fixedheader-bs` version 3.1.5
+* `org.webjars:datatables` version 1.10.19
+* `org.webjars:datatables-fixedheader` version 3.1.4
 * `org.webjars:requirejs-domready`, version 2.0.1-2
 * `org.webjars:require-css`, version 0.1.7
 * `org.xwiki.contrib.membership:application-membership-profile`, version 1.0.7
