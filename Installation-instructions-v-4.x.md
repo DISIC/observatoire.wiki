@@ -138,14 +138,14 @@ Custom code:
 
 ### Upgrade from a previous version
 
-* Existing dashboard attachments upgrade from version 3.x
+* **For the first installation of a version 4.1+**: Existing dashboard attachments upgrade
   * Download existing JSON data from `Demarches.Code.Top@data.json`
   * Download existing PDF file from `observatoire.WebHome@observatoire-de-la-dematerialisation-juin-2019.pdf` 
   * Edit the JSON file in UTF8 encoding and add the following property to the root object: `"metadata":{"date":"2019-06-30","schema":"1.0"}`
 * Using Administration->Content->Import, import the artifact xwiki-dinsic-wikidemarches-wikis-main-upgrade-<version>.xar
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 * Manually upgrade the non-upgradable pages that were modified since last install
-* Create a named dashboard "2019-06-30" and attach to it as "data.json" the JSON file modified in the first action of this paragraph, and the downloaded PDF as the dashboard PDF in the dashboard PDF dedicated field, using the XWiki attachment selector.
+* **For the first installation of a version 4.1+**: Create a named dashboard "2019-juin" and attach to it as "data.json" the JSON file modified in the first action of this paragraph, and the downloaded PDF as the dashboard PDF in the dashboard PDF dedicated field, using the XWiki attachment selector.
 
 ### Data import (whenever required)
 * Install the following jars, **in WEB-INF/lib** (or update them to the specified version if already present). Note: if these jars are installed with extension manager, remove them first from extension manager.
