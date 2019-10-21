@@ -160,7 +160,7 @@ Custom code:
 * Go to page "Administration.TopDemarchesImport", upload the top démarches file and proceed with its batch import.
 * Go to page "Administration.TopDemarchesPingdomScoreImport", upload the file obtained from top démarches file (sheet with pingdom data) and proceed with its batch import.
 
-### Generate data for the observatoire dashboard (whenever required)
-TODO: fix this process
+### Generate data for the observatoire dashboard (whenever required) - only for versions lower than 4.1
+
 This operation is to be executed whenever the data of the dashboard needs to be refreshed from live platform data, e.g. after an import.
 * Go to page "Demarches.Code.Top" and click the button "Generate json data and attach it to this page".
