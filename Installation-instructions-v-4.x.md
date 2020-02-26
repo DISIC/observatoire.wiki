@@ -148,7 +148,7 @@ Custom code:
 * Manually upgrade the non-upgradable pages that were modified since last install
 * **For the first installation of a version 4.1+**: Create a named dashboard "2019-juin" and attach to it as "data.json" the JSON file modified in the first action of this paragraph, and the downloaded PDF as the dashboard PDF in the dashboard PDF dedicated field, using the XWiki attachment selector.
 
-### Configuration of Analytics
+### Configuration of Analytics (whenever/if required)
 * In Adminitstration -> Autre -> Piwik configure the following settings:
 ** url piwik : the URL of the Matomo server that is to collect the information
 ** Methode de tracking : tracking par Javascript
