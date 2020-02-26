@@ -121,6 +121,7 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
 * `org.webjars:requirejs-domready`, version 2.0.1-2
 * `org.webjars:require-css`, version 0.1.7
 * `org.xwiki.contrib.membership:application-membership-profile`, version 1.0.7
+* Matomo Application (`org.xwiki.contrib:application-piwik-extension`), version 1.3.1
 
 Custom code: 
 
@@ -146,6 +147,15 @@ Custom code:
 * Manually remove from the wiki the pages that were deleted from the repo since the last install
 * Manually upgrade the non-upgradable pages that were modified since last install
 * **For the first installation of a version 4.1+**: Create a named dashboard "2019-juin" and attach to it as "data.json" the JSON file modified in the first action of this paragraph, and the downloaded PDF as the dashboard PDF in the dashboard PDF dedicated field, using the XWiki attachment selector.
+
+### Configuration of Analytics
+* In Adminitstration -> Autre -> Piwik configure the following settings:
+** url piwik : the URL of the Matomo server that is to collect the information
+** Methode de tracking : tracking par Javascript
+** Id du site : the site id obtained from the Matomo server that is to collect the information
+** Tracking des utilisateurs : Non
+** Tracking multi-domaine : Non
+** URL du domaine : laisser vide
 
 ### Data import (whenever required)
 * Install the following jars, **in WEB-INF/lib** (or update them to the specified version if already present). Note: if these jars are installed with extension manager, remove them first from extension manager.
