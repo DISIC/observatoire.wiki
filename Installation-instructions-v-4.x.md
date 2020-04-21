@@ -156,12 +156,12 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
 
 ### Configuration of Analytics (whenever/if required)
 * In Adminitstration -> Autre -> Piwik configure the following settings:
-** url piwik : the URL of the Matomo server that is to collect the information
-** Methode de tracking : tracking par Javascript
-** Id du site : the site id obtained from the Matomo server that is to collect the information
-** Tracking des utilisateurs : Non
-** Tracking multi-domaine : Non
-** URL du domaine : laisser vide
+  * url piwik : the URL of the Matomo server that is to collect the information
+  * Methode de tracking : tracking par Javascript
+  * Id du site : the site id obtained from the Matomo server that is to collect the information
+  * Tracking des utilisateurs : Non
+  * Tracking multi-domaine : Non
+  * URL du domaine : leave empty
 
 ### Data import (whenever required)
 * Install the following jars, **in WEB-INF/lib** (or update them to the specified version if already present). Note: if these jars are installed with extension manager, remove them first from extension manager.
