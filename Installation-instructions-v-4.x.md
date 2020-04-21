@@ -127,7 +127,7 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
 
 #### To be removed : 
 * Help Center Application 1.2, Sandbox application 9.11.3, Help Application 9.11.3
-* Distribution Flavour Tour 9.11.3 : `org.xwiki.platform:xwiki-platform-distribution-flavor-tour` - check all boxes for deleting all pages when asked
+* XWiki Platform - Distribution - Flavor - Tour 9.11.3 : `org.xwiki.platform:xwiki-platform-distribution-flavor-tour` - check all boxes for deleting all pages when asked
 * Tour Application 1.1 : `org.xwiki.contrib:application-tour-ui` - check all boxes for deleting all pages when asked
 
 ### Custom code
