@@ -106,7 +106,9 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
 
 ## Main wiki
 
-### Extensions to be installed:
+### Extensions
+
+#### To be installed : 
 
 * XWiki Livetable Exporter Macro, version at least 3.1-SNAPSHOT built from master with head above f43d76968b63dc3587b5aac6b3d22c45c68e5cd1 (extension id: `org.xwiki.contrib:xwiki-livetable-exporter-macro`)
 * UIN Script Service (for creating new Avis): `org.xwiki.contrib:api-uin-scriptservice` version 2.0
@@ -122,6 +124,10 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
 * `org.webjars:require-css`, version 0.1.7
 * `org.xwiki.contrib.membership:application-membership-profile`, version 1.0.7
 * Matomo Application (`org.xwiki.contrib:application-piwik-extension`), version 1.3.1
+
+#### To be removed : 
+* Distribution Flavour Tour 9.11.3 : `org.xwiki.platform:xwiki-platform-distribution-flavor-tour` - check all boxes for deleting all pages when asked
+* Tour Application 1.1 : `org.xwiki.contrib:application-tour-ui` - check all boxes for deleting all pages when asked
 
 Custom code: 
 
