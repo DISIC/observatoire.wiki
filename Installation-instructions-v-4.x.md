@@ -126,6 +126,7 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
 * Matomo Application (`org.xwiki.contrib:application-piwik-extension`), version 1.3.1
 
 #### To be removed : 
+* Help Center Application 1.2, Sandbox application 9.11.3, Help Application 9.11.3
 * Distribution Flavour Tour 9.11.3 : `org.xwiki.platform:xwiki-platform-distribution-flavor-tour` - check all boxes for deleting all pages when asked
 * Tour Application 1.1 : `org.xwiki.contrib:application-tour-ui` - check all boxes for deleting all pages when asked
 
@@ -140,7 +141,6 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
   * Go on the main page, in french language, and manually change the url the delete action URL with parameter ?language=fr (/xwiki/bin/delete/Main/WebHome?language=fr)
   * Confirm delete, accept to delete pages from the extension "XWiki Platform - Distribution - Flavor - Common" (click "sélectionner tout", there's a bug in the platform)
   * Restore the wiki in French language only
-* Uninstall the following extensions: Help Center Application 1.2, Sandbox application 9.11.3, Help Application 9.11.3
 * Import xwiki-dinsic-wikidemarches-wikis-main-<version>.xar
 
 #### Upgrade from a previous version
