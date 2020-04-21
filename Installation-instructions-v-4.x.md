@@ -129,9 +129,9 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
 * Distribution Flavour Tour 9.11.3 : `org.xwiki.platform:xwiki-platform-distribution-flavor-tour` - check all boxes for deleting all pages when asked
 * Tour Application 1.1 : `org.xwiki.contrib:application-tour-ui` - check all boxes for deleting all pages when asked
 
-Custom code: 
+### Custom code
 
-### First install
+#### First install
 
 * Delete the french translation of the Main.WebHome page, as follows: 
   * Go to wiki administration
@@ -143,7 +143,7 @@ Custom code:
 * Uninstall the following extensions: Help Center Application 1.2, Sandbox application 9.11.3, Help Application 9.11.3
 * Import xwiki-dinsic-wikidemarches-wikis-main-<version>.xar
 
-### Upgrade from a previous version
+#### Upgrade from a previous version
 
 * **For the first installation of a version 4.1+**: Existing dashboard attachments upgrade
   * Download existing JSON data from `Demarches.Code.Top@data.json`
