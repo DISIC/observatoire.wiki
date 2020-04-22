@@ -39,6 +39,13 @@ The following additional settings are required by the project:
   * download the excel plugin jar from http://maven.xwiki.org/releases/org/xwiki/contrib/xwiki-plugin-excel/1.1/xwiki-plugin-excel-1.1.jar and copy it in WEB-INF/lib
   * download jxl plugin from https://repo1.maven.org/maven2/net/sourceforge/jexcelapi/jxl/2.6.12/jxl-2.6.12.jar and copy it in WEB-INF/lib
   * add ",com.xpn.xwiki.plugin.excel.ExcelPlugin" at the end of the value of xwiki.plugins in xwiki.cfg
+* Deploy the patch for XCOMMONS-1151, as follows:
+  * download jar http://maven.xwiki.org/releases/org/xwiki/platform/xwiki-platform-rendering-macro-script/9.11.8/xwiki-platform-rendering-macro-script-9.11.8.jar 
+  * copy this jar in `WEB-INF/lib` folder
+  * remove `xwiki-platform-rendering-macro-script-9.11.3.jar` jar from that folder
+  * download jar https://repo1.maven.org/maven2/org/codehaus/groovy/groovy-all/2.4.13/groovy-all-2.4.13.jar
+  * copy this jar in `WEB-INF/lib` folder
+  * remove `groovy-all-2.4.7` jar from that folder
 * Restart the server (once the operations below are done as well)
 
 ## Apache configuration
