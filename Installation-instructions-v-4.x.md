@@ -174,14 +174,20 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
 * Install the following jars, **in WEB-INF/lib** (or update them to the specified version if already present). Note: if these jars are installed with extension manager, remove them first from extension manager.
   * opencsv api version 3.10 (the dependency of xwiki-batchimport-api v2.3)
   * xwiki-batchimport-api, version 2.3
-  * xwiki-batchimport-postprocessors-listidentifier version 2.3
+  * xwiki-batchimport-postprocessors-listidentifier version at least 2.4-SNAPSHOT with head above d523e277112839e10cc3e3305cc35fc6f0584006
   * xwiki-dinsic-wikidemarches-extensions-batch-imports-api version current version
 * Using extension manager in the UI, install:
   * xwiki-batchimport-application version 2.3
 * Using the standard xar import: 
   * xwiki-dinsic-wikidemarches-extensions-batch-imports-ui current version
-* Go to page "Administration.TopDemarchesImport", upload the top démarches file and proceed with its batch import.
-* Go to page "Administration.TopDemarchesPingdomScoreImport", upload the file obtained from top démarches file (sheet with pingdom data) and proceed with its batch import.
+* Prepare the import file: 
+** remove the comments file 
+** replace the sunglasses emoji in the column headers with the "[private]" key
+* Proceed to import data from this file:
+** Go to page "Administration.Top250Reset" and set the top250 value to all demarches to be imported to 0
+** Go to Demarches homepage and manually edit the remaining demarches marked "top250" to remove the flag
+** Go to page "Administration.TopDemarchesImport", upload the top démarches file and proceed with its batch import.
+* Go to page "Administration.TopDemarchesPingdomScoreImport", upload the file obtained from top démarches file (sheet with pingdom data) and proceed with its batch import. Make sure all mappings are still valid.
 
 ### Generate data for the observatoire dashboard (whenever required) - only for versions lower than 4.1
 
