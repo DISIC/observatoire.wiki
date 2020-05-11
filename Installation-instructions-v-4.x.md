@@ -46,6 +46,10 @@ The following additional settings are required by the project:
   * download jar https://repo1.maven.org/maven2/org/codehaus/groovy/groovy-all/2.4.13/groovy-all-2.4.13.jar
   * copy this jar in `WEB-INF/lib` folder
   * remove `groovy-all-2.4.7` jar from that folder
+* Deploy the patch for XWIKI-16960, as follows:
+  * get jar `xwiki-platform-dashboard-macro-9.11.8-XWIKI-14247-1321d264e4cc2da38c395ad46d3ff2cc388d0dbb.jar` from the bin folder of this project
+  * copy it in `WEB-INF/lib` folder
+  * remove `xwiki-platform-dashboard-macro-9.11.3.jar` jar from that folder
 * Restart the server (once the operations below are done as well)
 
 ## Apache configuration
