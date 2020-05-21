@@ -1,3 +1,5 @@
+**Note:** ce document n'est plus d'actualité, plusieurs modifications ont changé complétement ce schema de droits.
+
 ## Spécifications générales
 
 Les droits d'accès sont spécifiés par l'image suivante :
