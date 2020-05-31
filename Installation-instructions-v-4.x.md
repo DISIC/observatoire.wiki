@@ -122,7 +122,7 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
 #### To be installed : 
 
 * XWiki Livetable Exporter Macro, version at least 3.2-SNAPSHOT built from master with head above 68a7082741eacaad292d6b7ef366f7249c0f5254 (extension id: `org.xwiki.contrib:xwiki-livetable-exporter-macro`)
-** this will also install Job macro extension, as a dependency
+  * this will also install Job macro extension, as a dependency
 * UIN Script Service (for creating new Avis): `org.xwiki.contrib:api-uin-scriptservice` version 2.0
 * Open Sans font as webjar: Using advanced search, install the following extension `org.webjars.bower:open-sans` version 1.1.0
 * Query Generator and Query Macro, version 1.4.1 (extension id: `org.xwiki.contrib:application-querygenerator` )
