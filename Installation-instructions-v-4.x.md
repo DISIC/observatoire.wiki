@@ -129,7 +129,7 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
   * edit rights on page Macros.QueryGenerator and give 'view' right only to Admin group (local admin group)
 * AppWithin Minutes Charts and Data, version 1.2.2 (extension id: `org.xwiki.contrib:appwithinminutes-charts`
 * OpenCSV (for exporting data in CSV): `com.opencsv:opencsv` version 3.10
-* Chart.js Integration ( `org.xwiki.contrib:application-chartjs-ui` ), version 1.2
+* Chart.js Integration ( `org.xwiki.contrib:application-chartjs-ui` ), version 1.3
 * `org.webjars:datatables` version 1.10.19
 * `org.webjars:datatables-fixedheader` version 3.1.4
 * `org.webjars:requirejs-domready`, version 2.0.1-2
