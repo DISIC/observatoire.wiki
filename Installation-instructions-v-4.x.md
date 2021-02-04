@@ -192,7 +192,7 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
   * Go to page "Administration.Top250Reset" and set the top250 value to all demarches to be imported to 0
   * Go to Demarches homepage and manually edit the remaining demarches marked "top250" to remove the flag
   * Go to page "Administration.TopDemarchesImport", upload the top démarches file and proceed with its batch import.
-* Go to page "Administration.TopDemarchesPingdomScoreImport", upload the file obtained from top démarches file (sheet with pingdom data) and proceed with its batch import. Make sure all mappings are still valid.
+* **only for versions lower than 4.4** - Go to page "Administration.TopDemarchesPingdomScoreImport", upload the file obtained from top démarches file (sheet with pingdom data) and proceed with its batch import. Make sure all mappings are still valid.
 
 ### Generate data for the observatoire dashboard (whenever required) - only for versions lower than 4.1
 
