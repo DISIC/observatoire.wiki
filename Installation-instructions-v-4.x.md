@@ -186,8 +186,9 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
 * Using the standard xar import: 
   * xwiki-dinsic-wikidemarches-extensions-batch-imports-ui current version
 * Prepare the import file: 
+  * remove the first "Nom" column, the one containing emoji in the values
   * remove the comments column
-  * replace the sunglasses emoji in the column headers with the "[private]" key
+  * replace the sunglasses emoji and the rocket header in the column headers with the "[private] " key
 * Proceed to import data from this file:
   * Go to page "Administration.Top250Reset" and set the top250 value to all demarches to be imported to 0
   * Go to Demarches homepage and manually edit the remaining demarches marked "top250" to remove the flag
