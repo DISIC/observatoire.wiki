@@ -26,10 +26,10 @@ The following additional settings are required by the project:
     * set ```environment.permanentDirectory``` to the value corresponding to the current instance
     * set ```openoffice.homePath``` to the value corresponding to the current instance
     * if fetching data from Pingdom is needed, add ```pingdom.apitoken``` as a parameter, holding the api token obtained from the pingdom service ( https://www.pingdom.com/ )
-* Deploy `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` as follows:
-  * Checkout `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-b55fe5c5c2fb453bb4154999f94de7e014b7fa58.jar` from the bin folder of the wikidemarches git repository
+* Deploy `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-5ac27ae16a240b3e43376195312e34076dfe9ae4.jar` as follows:
+  * Checkout `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-5ac27ae16a240b3e43376195312e34076dfe9ae4.jar` from the bin folder of the wikidemarches git repository
   * Copy and paste this jar into the WEB-INF/lib folder of the webapp
-  * Remove `xwiki-platform-legacy-oldcore-9.11.3.jar` from the same folder
+  * Remove `xwiki-platform-legacy-oldcore-9.11.3.jar` from the same folder (or any older version of this jar)
 * Deploy `xwiki-platform-search-solr-api-DINSICDEMA9.11.3-45ad9b0e084d555ea5dc1361eb7edb41d61e30d0.jar` as follows:
   * Checkout the jar from the bin folder of the wikidemarches git repository
   * Copy and paste this jar into the WEB-INF/lib folder of the webapp
