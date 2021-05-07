@@ -197,6 +197,9 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
   * Go to page "Administration.TopDemarchesImport", upload the top démarches file and proceed with its batch import.
     * Upon import, check that mappings are all still valid with the columns names from the file
     * For the deduplication options step, choose "Ignore" as a value for the "duplicate values in file" option and "Mise à jour" for the "duplicate values on the wiki" option.
+  * Go to page "Administration.TopDemarchesImportEdiOnly", upload the top démarches file and proceed with its batch import.
+    * Upon import, check that mappings are all still valid with the columns names from the file
+    * For the deduplication options step, choose "Ignore" as a value for the "duplicate values in file" option and "Mise à jour" for the "duplicate values on the wiki" option.
 * **only for versions lower than 4.4** - Go to page "Administration.TopDemarchesPingdomScoreImport", upload the file obtained from top démarches file (sheet with pingdom data) and proceed with its batch import. Make sure all mappings are still valid.
 
 ### Generate data for the observatoire dashboard (whenever required) - only for versions lower than 4.1
