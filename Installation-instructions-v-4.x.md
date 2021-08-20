@@ -27,12 +27,12 @@ The following additional settings are required by the project:
     * set ```openoffice.homePath``` to the value corresponding to the current instance
     * if fetching data from Pingdom is needed, add ```pingdom.apitoken``` as a parameter, holding the api token obtained from the pingdom service ( https://www.pingdom.com/ )
 * Deploy `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-5ac27ae16a240b3e43376195312e34076dfe9ae4.jar` as follows:
-  * Checkout `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-5ac27ae16a240b3e43376195312e34076dfe9ae4.jar` from the bin folder of the wikidemarches git repository
-  * Copy and paste this jar into the WEB-INF/lib folder of the webapp
+  * Checkout `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-5ac27ae16a240b3e43376195312e34076dfe9ae4.jar` from the `bin` folder of the wikidemarches git repository
+  * Copy and paste this jar into the `WEB-INF/lib` folder of the webapp
   * Remove `xwiki-platform-legacy-oldcore-9.11.3.jar` from the same folder (or any older version of this jar)
 * Deploy `xwiki-platform-search-solr-api-DINSICDEMA9.11.3-45ad9b0e084d555ea5dc1361eb7edb41d61e30d0.jar` as follows:
-  * Checkout the jar from the bin folder of the wikidemarches git repository
-  * Copy and paste this jar into the WEB-INF/lib folder of the webapp
+  * Checkout the jar from the `bin` folder of the wikidemarches git repository
+  * Copy and paste this jar into the `WEB-INF/lib` folder of the webapp
   * Remove `xwiki-platorm-search-solr-api-9.11.3.jar` from that folder
 * Deploy the [xwiki-dinsic-wikidemarches-extensions-]tools-api-<version>.jar, built or released from module ``extensions/tools/tools-api`` or ``extensions/tools-api`` (starting with 4.2) in ``WEB-INF/lib``
 * Deploy the excel plugin in WEB-INF/lib as follows:
@@ -47,9 +47,12 @@ The following additional settings are required by the project:
   * copy this jar in `WEB-INF/lib` folder
   * remove `groovy-all-2.4.7` jar from that folder
 * Deploy the patch for XWIKI-16960, as follows:
-  * get jar `xwiki-platform-dashboard-macro-9.11.8-XWIKI-14247-1321d264e4cc2da38c395ad46d3ff2cc388d0dbb.jar` from the bin folder of this project
+  * get jar `xwiki-platform-dashboard-macro-9.11.8-XWIKI-14247-1321d264e4cc2da38c395ad46d3ff2cc388d0dbb.jar` from the `bin` folder of this project
   * copy it in `WEB-INF/lib` folder
   * remove `xwiki-platform-dashboard-macro-9.11.3.jar` jar from that folder
+* Deploy DSFR & static ressources:
+  * checkout the `dsfr-scoped` and the `dsfr-smileys` folder from the `web/src/main/webapp/uicomponents/` folder from the sources of this project
+  * copy these 2 folders in the `resources/uicomponents` folder of the XWiki instance - if the folders are there already, empty or remove the existing ones and replace them with the new ones.
 * Restart the server (once the operations below are done as well)
 
 ## Apache configuration
