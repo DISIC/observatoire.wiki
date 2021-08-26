@@ -55,7 +55,7 @@ The following additional settings are required by the project:
   * copy the `dsfr-smileys` folders in the `resources/uicomponents` folder of the XWiki instance - if the folder is there already, empty or remove the existing one and replace it with the new one.
   * for the `dsfr-scoped` folder, this is a bit less straightforward, as we need to replace files of the original DSFR distribution:
     1. create a folder named `dsfr-scoped` in `resources/uicomponents` folder of the XWiki instance.
-    2. get the unaltered dsfr version from [here](https://gouvfr.atlassian.net/wiki/spaces/DB/pages/223019574/D+veloppeurs#Fichiers-statiques), and copy the content of its `dist/` folder inside the previously created `dsfr-scoped`.
+    2. get the [unaltered dsfr version](https://github.com/GouvernementFR/dsfr/releases/download/v1.1.0/dsfr-v1.1.0.zip), and copy the content of its `dist/` folder inside the previously created `dsfr-scoped`.
     3. replace the content of the `resources/uicomponents/dsfr-scoped/css/` folder of the XWiki instance by the content of the `web/src/main/webapp/uicomponents/dsfr-scoped/css/` of this project.
 * Restart the server (once the operations below are done as well)
 
