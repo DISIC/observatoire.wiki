@@ -51,7 +51,7 @@ The following additional settings are required by the project:
   * copy it in `WEB-INF/lib` folder
   * remove `xwiki-platform-dashboard-macro-9.11.3.jar` jar from that folder
 * Deploy DSFR & static ressources:
-  * checkout the `dsfr-scoped` and the `dsfr-smileys` folder from the `web/src/main/webapp/uicomponents/` folder from the sources of this project
+  * checkout the `dsfr-scoped` and the `custom-icons` folder from the `web/src/main/webapp/uicomponents/` folder from the sources of this project
   * copy these 2 folders in the `resources/uicomponents` folder of the XWiki instance - if the folders are there already, empty or remove the existing ones and replace them with the new ones.
 
 ## Apache configuration
