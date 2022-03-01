@@ -138,6 +138,7 @@ Copy the folder ```static``` from the sources to the location ```/var/www/static
 * `org.webjars:require-css`, version 0.1.7
 * `org.xwiki.contrib.membership:application-membership-profile`, version 1.0.7
 * Matomo Application (`org.xwiki.contrib:application-piwik-extension`), version 1.3.1
+* JSON Storage API (`org.xwiki.contrib:api-jsonstore`) version 1.0
 
 #### To be removed : 
 * Help Center Application 1.2, Sandbox application 9.11.3, Help Application 9.11.3
