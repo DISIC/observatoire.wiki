@@ -58,7 +58,7 @@ The following additional settings are required by the project:
 
 * This project runs on a standard Apache configuration, which needs to serve the file from  [robots-public.txt](https://github.com/DISIC/wikidemarches/blob/master/web/robots-public.txt) as robots.txt .
 * The Apache configuration should pass requests to tomcat for / and include the following configurations:
-  * serve ```observatoire.numerique.gouv.fr``` with https and have ```voxusagers.numerique.gouv.fr``` and ```cerfa.numerique.gouv.fr``` as aliases, as well as the legacy domain names ```nosdemarches.gouv.fr``` and ```monavis.numerique.gouv.fr```
+  * serve ```observatoire.numerique.gouv.fr``` with https and have ```jedonnemonavis.numerique.gouv.fr``` and ```cerfa.numerique.gouv.fr``` as aliases, as well as the legacy domain names ```nosdemarches.gouv.fr```, ```monavis.numerique.gouv.fr``` and ```voxusagers.numerique.gouv.fr``` .
   * include the specific redirections described below: 
 
 ```
@@ -68,28 +68,32 @@ The following additional settings are required by the project:
     RewriteCond %{HTTP_HOST} "nosdemarches.gouv.fr"
     RewriteRule ^/(.*)$ https://monavis.numerique.gouv.fr/$1 [R,L,NE]
 
-    # Voxusagers homepage and login redirect to observatoire
+    # Backwards compat: All voxusagers redirects to jedonnemonavis
     RewriteCond %{HTTP_HOST} "voxusagers.numerique.gouv.fr"
+    RewriteRule ^/(.*)$ https://jedonnemonavis.numerique.gouv.fr/$1 [R,L,NE]
+
+    # Jedonnemonavis homepage and login redirect to observatoire
+    RewriteCond %{HTTP_HOST} "jedonnemonavis.numerique.gouv.fr"
     RewriteRule ^/$ https://observatoire.numerique.gouv.fr/ [R,L,NE]
-    RewriteCond %{HTTP_HOST} "voxusagers.numerique.gouv.fr"
+    RewriteCond %{HTTP_HOST} "jedonnemonavis.numerique.gouv.fr"
     RewriteRule ^/login(.*) https://observatoire.numerique.gouv.fr/ [R,L,NE]
 
-    # Backwards compat for button ressources: Legacy monavis URLs: all view-mode=formulaire-avis go to voxusagers
-    RewriteCond %{HTTP_HOST} "monavis.numerique.gouv.fr"
+    # Backwards compat for button ressources: Legacy monavis URLs: all view-mode=formulaire-avis go to jedonnemonavis
+    RewriteCond %{HTTP_HOST} "^monavis.numerique.gouv.fr$"
     RewriteCond %{QUERY_STRING} view-mode=formulaire-avis
-    RewriteRule ^/(.*)$ https://voxusagers.numerique.gouv.fr/$1 [R,L,NE]
+    RewriteRule ^/(.*)$ https://jedonnemonavis.numerique.gouv.fr/$1 [R,L,NE]
 
-    # Backwards compat for button ressources: Legacy nosdemarches URLs avis form URLs but which don't contain view-mode=formulaire-avis but contain nd_mode (and will also contain nd_source in practice) go to voxusagers
-    RewriteCond %{HTTP_HOST} "monavis.numerique.gouv.fr"
+    # Backwards compat for button ressources: Legacy nosdemarches URLs avis form URLs but which don't contain view-mode=formulaire-avis but contain nd_mode (and will also contain nd_source in practice) go to jedonnemonavis
+    RewriteCond %{HTTP_HOST} "^monavis.numerique.gouv.fr$"
     RewriteCond %{QUERY_STRING} nd_mode
-    RewriteRule ^/(.*)$ https://voxusagers.numerique.gouv.fr/$1 [R,L,NE]
+    RewriteRule ^/(.*)$ https://jedonnemonavis.numerique.gouv.fr/$1 [R,L,NE]
 
-    # Backwards compat for button ressources: all static ressources of monavis are now voxusagers ressources, with the new static ressources path
-    RewriteCond %{HTTP_HOST} "monavis.numerique.gouv.fr"
-    RewriteRule ^/monavis-static/(.*)$ https://voxusagers.numerique.gouv.fr/static/$1 [R,L,NE]
+    # Backwards compat for button ressources: all static ressources of monavis are now jedonnemonavis ressources, with the new static ressources path
+    RewriteCond %{HTTP_HOST} "^monavis.numerique.gouv.fr$"
+    RewriteRule ^/monavis-static/(.*)$ https://jedonnemonavis.numerique.gouv.fr/static/$1 [R,L,NE]
 
     # Backwards compat: all other monavis URLs (which haven't matched above, so they're not button ressources) go to observatoire
-    RewriteCond %{HTTP_HOST} "monavis.numerique.gouv.fr"
+    RewriteCond %{HTTP_HOST} "^monavis.numerique.gouv.fr$"
     RewriteRule ^/(.*)$ https://observatoire.numerique.gouv.fr/$1 [R,L,NE]
 
     # Homepage is displayed as / whichever its actual address is
