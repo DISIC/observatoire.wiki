@@ -121,6 +121,10 @@ ProxyPass /static !
 ```
 Copy the folder ```static``` from the sources to the location ```/var/www/static``` on the server. Change owner to folder and subfolders to www-data.
 
+### Out of service ressources
+
+From the sources folder `maintenance`, deploy the `maintenance.html` and `error.html` as the static files to serve by Apache whenever the platform is down. Configuration of these files may depend on the installation.
+
 ## Main wiki
 
 ### Extensions
