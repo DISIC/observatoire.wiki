@@ -131,7 +131,7 @@ Installer les fichiers `maintenance.html` et `error.html` (du répértoire `main
 
 Redemarrer le wiki à ce moment et le serveur Apache httpd pour prendre en compte les configurations ci-dessus.
 
-## Configuration du Wiki
+## Configuration du wiki
 
 Accéder au wiki à partir du navigateur pour faire les configurations suivantes.
 
