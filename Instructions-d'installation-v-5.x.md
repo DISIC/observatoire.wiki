@@ -188,3 +188,7 @@ Accéder au wiki à partir du navigateur pour faire les configurations suivantes
   * Tracking des utilisateurs : Non
   * Tracking multi-domaine : Non
   * URL du domaine : laisser vide
+
+# Import des données de l'observatoire (si nécessaire)
+
+Suivre les instructions dédiées: https://github.com/DISIC/observatoire/wiki/Import-des-donn%C3%A9es-de-l'observatoire---v5.x
