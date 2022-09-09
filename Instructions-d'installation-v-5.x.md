@@ -191,4 +191,5 @@ Accéder au wiki à partir du navigateur pour faire les configurations suivantes
 
 # Import des données de l'observatoire (si nécessaire)
 
-Suivre les instructions dédiées: https://github.com/DISIC/observatoire/wiki/Import-des-donn%C3%A9es-de-l'observatoire---v5.x
+Suivre les instructions dédiées: [Import des données de l'observatoire v5.x
+](https://github.com/DISIC/observatoire/wiki/Import-des-donn%C3%A9es-de-l'observatoire---v5.x)
