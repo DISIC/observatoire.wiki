@@ -187,4 +187,4 @@ Accéder au wiki à partir du navigateur pour faire les configurations suivantes
   * Id du site : l'id obtenu depuis le serveur Matomo configuré à la première étape
   * Tracking des utilisateurs : Non
   * Tracking multi-domaine : Non
-  * URL du domaine : laisser vite
+  * URL du domaine : laisser vide
