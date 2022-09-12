@@ -65,7 +65,7 @@ Faire les configurations suivantes:
 ### Première installation & mise à jour
 * Mettre en place l'accès à la base de données sans mot de passe pour l'utilisateur `root`
 * Dans le répértoire home de l'utilisateur `root`, copier le répértoire `[aggregates](https://github.com/DISIC/observatoire/tree/master/aggregates)` des sources de ce projet
-* Mettre en place la tâche périodique suivante dans `crontab`: <br />
+* Mettre en place la tâche périodique suivante dans `crontab` (ou s'assurer qu'elle est presènte et active si ce n'est pas la première installation): <br />
 `1 * * * * /root/aggregates/update.sh > /dev/null`
 
 ### Première installation: calcul des données pour le passé
