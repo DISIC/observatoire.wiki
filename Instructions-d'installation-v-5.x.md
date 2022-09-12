@@ -60,6 +60,17 @@ Faire les configurations suivantes:
   * télécharger les répértoires `dsfr-scoped` et `custom-wikidemarches` du répértoire `web/src/main/webapp/uicomponents/` des sources du projet
   * copier ces 2 répértoires dans le répértoire `resources/uicomponents` du war installé - si les répértoires sont déjà présents, les vider ou les supprimer avant de les remplacer avec les nouveaux.
 
+## Mise en place des ressources pour le calcul des données agrégées des avis
+
+### Première installation & mise à jour
+* Mettre en place l'accès à la base de données sans mot de passe pour l'utilisateur `root`
+* Dans le répértoire home de l'utilisateur `root`, copier le répértoire `[aggregates](https://github.com/DISIC/observatoire/tree/master/aggregates)` des sources de ce projet
+* Mettre en place la tâche périodique suivante dans `crontab`: <br />
+`1 * * * * /root/aggregates/update.sh > /dev/null`
+
+### Première installation: calcul des données pour le passé
+Après avoir installé les scripts pour la première fois (_mais avant d'activer la tâche périodique_), il faut calculer les données agrégées des avis pour le passé. Pour cela, executer le script `calcbymonth.sh` du répértoire `aggregates` une fois pour chaque année de données du passé, en passant l'annéé en paramètre (par exemple `calcbymonth.sh 2018`). Attention, cette opération est longue à éxecuter.
+
 ## Configuration Apache httpd
 
 * Configurer le fichier [robots-public.txt](https://github.com/DISIC/wikidemarches/blob/master/web/robots-public.txt) pour être servi par Apache en tant que `robots.txt` sur la racine
