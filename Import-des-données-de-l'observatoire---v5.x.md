@@ -15,7 +15,7 @@ Cette documentation décrit les étapes à suivre pour importer les données de 
   * remplacer les emojis des entetes de colonnes avec la particule `[private]`
 * Importer les données de ce fichier ainsi:
   * Aller à la page "Administration.Top250Reset" et mettre la valeur du champ `top250` à 0 pour toutes les démarhces importées ainsi:
-* suivre l'assistant d'import en utilisant le fichier `.csv` à importer préparé tel que décrit ci-dessus
+    * suivre l'assistant d'import en utilisant le fichier `.csv` à importer préparé tel que décrit ci-dessus
     * à l'étape d'association de colonnes, vérifier que toutes les associations sont valides
     * à l'étape de deduplication, choisir "Ignore" comme valeur pour la question "duplicate values in file" option et "Mise à jour" pour la question "duplicate values on the wiki".
     * aller à la page "/Demarches" et modifier les démarches qui restent marquées comme `top250` pour mettre la valeur à 0 jusqu'à ne plus avoir aucune démarche marquée comme `top250`
