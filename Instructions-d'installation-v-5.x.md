@@ -134,6 +134,8 @@ Installer les fichiers `maintenance.html` et `error.html` (du répértoire `main
 
 Redemarrer le wiki à ce moment et le serveur Apache httpd pour prendre en compte les configurations ci-dessus.
 
+<hr />
+
 ## Mise en place des ressources pour le calcul des données agrégées des avis
 
 ### Première installation & mise à jour
