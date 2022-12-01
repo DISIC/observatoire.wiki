@@ -32,33 +32,33 @@ Faire les configurations suivantes:
     * dans la configuration de la base de donnée activée (mysql), ajouter la ligne suivante à la suite des autres lignes commençant par `<mapping...`:<br />
     ```<mapping resource="observatoire/aggregates.hbm.xml"/>```
 * Installer `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-5ac27ae16a240b3e43376195312e34076dfe9ae4.jar` ainsi:
-  * copier le fichier du répértoire [bin](https://github.com/DISIC/wikidemarches/tree/master/web/src/main/bin) des sources
-  * coller ce fichier dans le répértoire `WEB-INF/lib` du war installé
-  * supprimer le fichier `xwiki-platform-legacy-oldcore-9.11.3.jar` de ce répértoire (ou une autre version ancienne de ce fichier)
+  * copier le fichier du répertoire [bin](https://github.com/DISIC/wikidemarches/tree/master/web/src/main/bin) des sources
+  * coller ce fichier dans le répertoire `WEB-INF/lib` du war installé
+  * supprimer le fichier `xwiki-platform-legacy-oldcore-9.11.3.jar` de ce répertoire (ou une autre version ancienne de ce fichier)
 * Installer `xwiki-platform-search-solr-api-DINSICDEMA9.11.3-45ad9b0e084d555ea5dc1361eb7edb41d61e30d0.jar` ainsi:
-  * copier le fichier du répértoire [bin](https://github.com/DISIC/wikidemarches/tree/master/web/src/main/bin) des sources
-  * coller ce fichier dans le répértoire `WEB-INF/lib` du war installé
-  * supprimer le fichier `xwiki-platorm-search-solr-api-9.11.3.jar` de ce répértoire (ou une autre version ancienne de ce fichier)
+  * copier le fichier du répertoire [bin](https://github.com/DISIC/wikidemarches/tree/master/web/src/main/bin) des sources
+  * coller ce fichier dans le répertoire `WEB-INF/lib` du war installé
+  * supprimer le fichier `xwiki-platorm-search-solr-api-9.11.3.jar` de ce répertoire (ou une autre version ancienne de ce fichier)
 * Installer le correctif pour XCOMMONS-1151 ainsi:
   * télécharger le fichier http://maven.xwiki.org/releases/org/xwiki/platform/xwiki-platform-rendering-macro-script/9.11.8/xwiki-platform-rendering-macro-script-9.11.8.jar 
-  * copier le fichier dans le répértoire `WEB-INF/lib` du war installé
-  * supprimer le fichier `xwiki-platform-rendering-macro-script-9.11.3.jar` de ce répértoire (ou une autre version ancienne de ce fichier)
+  * copier le fichier dans le répertoire `WEB-INF/lib` du war installé
+  * supprimer le fichier `xwiki-platform-rendering-macro-script-9.11.3.jar` de ce répertoire (ou une autre version ancienne de ce fichier)
   * télécharger le fichier https://repo1.maven.org/maven2/org/codehaus/groovy/groovy-all/2.4.13/groovy-all-2.4.13.jar
-  * copier le fichier dans le répértoire `WEB-INF/lib` du war installé
-  * supprimer le fichier `groovy-all-2.4.7` de ce répértoire
+  * copier le fichier dans le répertoire `WEB-INF/lib` du war installé
+  * supprimer le fichier `groovy-all-2.4.7` de ce répertoire
 * Installer le correctif pour XWIKI-16960 ainsi:
-  * copier le fichier `xwiki-platform-dashboard-macro-9.11.8-XWIKI-14247-1321d264e4cc2da38c395ad46d3ff2cc388d0dbb.jar` du répértoire [bin](https://github.com/DISIC/wikidemarches/tree/master/web/src/main/bin) des sources
-  * coller ce fichier dans le répértoire `WEB-INF/lib` du war installé
-  * supprimer le fichier `xwiki-platform-dashboard-macro-9.11.3.jar` de ce répértoire (ou une autre version ancienne de ce fichier)
-* Installer le fichier [xwiki-dinsic-wikidemarches-extensions-]tools-api-<version>.jar (compilé à partir du module [extensions/tools-api](https://github.com/DISIC/wikidemarches/tree/master/extensions/tools-api)), dans le répértoire `WEB-INF/lib` du war installé
+  * copier le fichier `xwiki-platform-dashboard-macro-9.11.8-XWIKI-14247-1321d264e4cc2da38c395ad46d3ff2cc388d0dbb.jar` du répertoire [bin](https://github.com/DISIC/wikidemarches/tree/master/web/src/main/bin) des sources
+  * coller ce fichier dans le répertoire `WEB-INF/lib` du war installé
+  * supprimer le fichier `xwiki-platform-dashboard-macro-9.11.3.jar` de ce répertoire (ou une autre version ancienne de ce fichier)
+* Installer le fichier [xwiki-dinsic-wikidemarches-extensions-]tools-api-<version>.jar (compilé à partir du module [extensions/tools-api](https://github.com/DISIC/wikidemarches/tree/master/extensions/tools-api)), dans le répertoire `WEB-INF/lib` du war installé
   * supprimer une version ancienne de ce fichier si elle est présente
-* Installer le plugin Excel dans le répértoire `WEB-INF/lib` du war installé ainsi:
-  * télécharger le fichier http://maven.xwiki.org/releases/org/xwiki/contrib/xwiki-plugin-excel/1.1/xwiki-plugin-excel-1.1.jar et le copier dans le répértoire `WEB-INF/lib`
-  * télécharger le fichier from https://repo1.maven.org/maven2/net/sourceforge/jexcelapi/jxl/2.6.12/jxl-2.6.12.jar et le copier dans le répértoire `WEB-INF/lib`
+* Installer le plugin Excel dans le répertoire `WEB-INF/lib` du war installé ainsi:
+  * télécharger le fichier http://maven.xwiki.org/releases/org/xwiki/contrib/xwiki-plugin-excel/1.1/xwiki-plugin-excel-1.1.jar et le copier dans le répertoire `WEB-INF/lib`
+  * télécharger le fichier from https://repo1.maven.org/maven2/net/sourceforge/jexcelapi/jxl/2.6.12/jxl-2.6.12.jar et le copier dans le répertoire `WEB-INF/lib`
   * ajouter `,com.xpn.xwiki.plugin.excel.ExcelPlugin` à la fin de la valeur de la propriété `xwiki.plugins` dans `xwiki.cfg`
 * Installer les ressources DSFR & et les ressources statiques du projet:
-  * télécharger les répértoires `dsfr-scoped` et `custom-wikidemarches` du répértoire `web/src/main/webapp/uicomponents/` des sources du projet
-  * copier ces 2 répértoires dans le répértoire `resources/uicomponents` du war installé - si les répértoires sont déjà présents, les vider ou les supprimer avant de les remplacer avec les nouveaux.
+  * télécharger les répertoires `dsfr-scoped` et `custom-wikidemarches` du répertoire `web/src/main/webapp/uicomponents/` des sources du projet
+  * copier ces 2 répertoires dans le répertoire `resources/uicomponents` du war installé - si les répertoires sont déjà présents, les vider ou les supprimer avant de les remplacer avec les nouveaux.
 
 ## Configuration Apache httpd
 
@@ -124,11 +124,11 @@ Alias "/static" /var/www/static
 ```
 ProxyPass /static !
 ```
-Copier le répértoire `static` des sources vers ```/var/www/static``` sur le serveur. Changer le propriétaire du répértoire et sous-répértoires vers l'utilisateur `www-data`.
+Copier le répertoire `static` des sources vers ```/var/www/static``` sur le serveur. Changer le propriétaire du répertoire et sous-répertoires vers l'utilisateur `www-data`.
 
 ### Ressources "out of service"
 
-Installer les fichiers `maintenance.html` et `error.html` (du répértoire `maintenance` des sources) comme fichiers à servir par Apache lorsque le tomcat est indisponible. La configuration de ces fichiers au niveau d'apache dépend des éléments spécifiques de l'installation.
+Installer les fichiers `maintenance.html` et `error.html` (du répertoire `maintenance` des sources) comme fichiers à servir par Apache lorsque le tomcat est indisponible. La configuration de ces fichiers au niveau d'apache dépend des éléments spécifiques de l'installation.
 
 <hr />
 
@@ -140,12 +140,12 @@ Redemarrer le wiki à ce moment et le serveur Apache httpd pour prendre en compt
 
 ### Première installation & mise à jour
 * Mettre en place l'accès à la base de données sans mot de passe pour l'utilisateur `root`
-* Dans le répértoire home de l'utilisateur `root`, copier le répértoire [`aggregates`](https://github.com/DISIC/observatoire/tree/master/aggregates) des sources de ce projet
+* Dans le répertoire home de l'utilisateur `root`, copier le répertoire [`aggregates`](https://github.com/DISIC/observatoire/tree/master/aggregates) des sources de ce projet
 * Mettre en place la tâche périodique suivante dans `crontab` (ou s'assurer qu'elle est presènte et active si ce n'est pas la première installation): <br />
 `1 * * * * /root/aggregates/update.sh > /dev/null`
 
 ### Première installation: calcul des données pour le passé
-Après avoir installé les scripts pour la première fois (_mais avant d'activer la tâche périodique_), il faut calculer les données agrégées des avis pour le passé. Pour cela, executer le script `calcbymonth.sh` du répértoire `aggregates` une fois pour chaque année de données du passé, en passant l'annéé en paramètre (par exemple `calcbymonth.sh 2018`). Attention, cette opération est longue à éxecuter.
+Après avoir installé les scripts pour la première fois (_mais avant d'activer la tâche périodique_), il faut calculer les données agrégées des avis pour le passé. Pour cela, exécuter le script `calcbymonth.sh` du répertoire `aggregates` une fois pour chaque année de données du passé, en passant l'annéé en paramètre (par exemple `calcbymonth.sh 2018`). Attention, cette opération est longue à éxecuter.
 
 ## Configuration du wiki
 
