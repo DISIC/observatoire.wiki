@@ -30,8 +30,8 @@ Faire les configurations suivantes:
     * mettre le token d'API pingdom obtenu depuis  (https://www.pingdom.com/ ) dans `pingdom.apitoken`.
   * dans `hibernate.cfg.xml`:
     * dans la configuration de la base de donnée activée (mysql), ajouter les lignes suivantes à la suite des autres lignes commençant par `<mapping...`:<br />
-    ```<mapping resource="observatoire/aggregates.hbm.xml"/>```
-    ```<mapping resource="observatoire/avis.hbm.xml"/>```
+    ```<mapping resource="observatoire/aggregates.hbm.xml"/>
+       <mapping resource="observatoire/avis.hbm.xml"/>```
 * Installer `xwiki-platform-legacy-oldcore-DINSICDEMA9.11.3-5ac27ae16a240b3e43376195312e34076dfe9ae4.jar` ainsi:
   * copier le fichier du répertoire [bin](https://github.com/DISIC/wikidemarches/tree/master/web/src/main/bin) des sources
   * coller ce fichier dans le répertoire `WEB-INF/lib` du war installé
