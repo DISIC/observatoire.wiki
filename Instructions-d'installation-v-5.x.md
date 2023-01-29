@@ -156,7 +156,7 @@ Accéder au wiki à partir du navigateur pour faire les configurations suivantes
 
 #### À installer : 
 
-* XWiki Livetable Exporter Macro, version `4.0` (extension id: `org.xwiki.contrib:xwiki-livetable-exporter-macro`)
+* XWiki Livetable Exporter Macro, version `4.0.1` (extension id: `org.xwiki.contrib:xwiki-livetable-exporter-macro`)
   * ceci installera également Job Macro et tant que dépendance
 * UIN Script Service: `org.xwiki.contrib:api-uin-scriptservice`, version `2.0`
 * Open Sans Font Webjar: En utilisant la recherche avancée, installer l'extension `org.webjars.bower:open-sans` à la version `1.1.0`
